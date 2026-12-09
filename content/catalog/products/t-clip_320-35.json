@@ -1,0 +1,192 @@
+{
+  "slug": "t-clip_320-35",
+  "category": "mini-thermal-scope",
+  "family": "Clip-ons",
+  "status": "published",
+  "name": "T-Clip 320-35",
+  "sku": null,
+  "summary": "Experience the power of irARM™ T-Clip 320-35 Thermal Scope. Compact, lightweight, and packed with advanced features. Sold by Erglon Ltd.",
+  "seo_title": "irARM™ T -Clip 320-35 Thermal Scope | Compact & Advanced",
+  "description_md": "The irARM T-Clip 320-35 is a high-performance 3-in-1 thermal imaging scope designed for precise LWIR imaging in a compact and ergonomic form. Featuring a 320 × 240 detector with a 12 µm pixel pitch and an NETD below 20 mK, it delivers sharp, detailed thermal imagery across a 6.29° (H) × 4.71° (V) field of view at a fast 60 Hz refresh rate. Its triple-use design lets it serve first as a handheld monocular for surveying your surroundings, and then, via the high-quality quick-detach auto flip mount, as a 2.0x clip-on in front of a day scope or as a standalone weapon sight. With 38 mm of eye relief, a long-eye-relief eyepiece, and no diopter adjustment required, the T-Clip 320-35 provides comfortable, natural observation for extended periods, making it ideal for professional surveillance, security patrols, tactical operations, wildlife observation, and search and rescue missions.\n\nImagery is presented on a high-resolution 1024 × 768 OLED display, with 1x, 2x, and 4x digital zoom, adjustable color palettes, multiple reticle types and colors, Picture-in-Picture mode, and a built-in ballistic calculator for precise shot placement. Equipped with 64 GB of internal EMMC storage, the T-Clip 320-35 captures still images and records up to 4 hours of video, providing dependable documentation of field operations. Powered by a single non-proprietary CR123A battery for roughly 2.5 hours of continuous runtime, it also accepts external power through its USB Type-C port for extended sessions. Its compact housing measures 114 × 63 × 70 mm (4.5 × 2.5 × 2.8 in) and weighs just 315 grams, offering a balance of portability, stability, and comfort in both stationary and mobile applications.\n\nThe T-Clip 320-35 is supplied as a complete kit, including the clip-on unit, a CR123A battery, a protective cloth, and a durable soft carrying case, providing everything needed for immediate deployment. Waterproof and shockproof and backed by a five-year warranty, it combines high-resolution LWIR performance, compact portability, and practical usability. With human detection out to 1,850 m, vehicle detection to 4,470 m, and drone recognition at 970 m, its advanced thermal imaging capabilities make it a versatile and indispensable tool for professional users in security, industrial monitoring, wildlife observation, tactical operations, and other applications requiring portable, high-quality thermal observation in challenging environments.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "320 × 240 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "6.29° (H) × 4.71° (V)"
+        ],
+        [
+          "Eye Relief",
+          "38 mm"
+        ],
+        [
+          "Memory",
+          "4 hours of video"
+        ],
+        [
+          "Package",
+          "Clip-On, CR123A Battery, Cloth, Soft Case"
+        ],
+        [
+          "Size",
+          "114 × 63 × 70 mm (4.5 × 2.5 × 2.8 in)"
+        ],
+        [
+          "Weight",
+          "315 grams"
+        ],
+        [
+          "Warranty",
+          "5 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "35 mm"
+        ],
+        [
+          "Clip-on magnification",
+          "2.0x"
+        ],
+        [
+          "Digital Zoom",
+          "1x, 2x, 4x"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "< 20 mK"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "Diopter Adjustment",
+          "No diopter adjustment needed"
+        ]
+      ]
+    },
+    {
+      "title": "Display and power",
+      "rows": [
+        [
+          "Display",
+          "High resolution 1024 x 768 OLED display"
+        ],
+        [
+          "Storage",
+          "Built-in EMMC storage (64 GB)"
+        ],
+        [
+          "Battery type",
+          "One CR123A"
+        ],
+        [
+          "Battery Life",
+          "2.5 hours battery life"
+        ],
+        [
+          "External power",
+          "Through the USB Type-C port"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "12 µm thermal detector, NETD < 20 mK",
+        "Fast 60 Hz imaging",
+        "1x, 2x, 4x digital zoom",
+        "Adjustable color palettes",
+        "High resolution 1024 x 768 OLED display",
+        "Long eye relief eyepiece",
+        "No diopter adjustment needed",
+        "Ballistic Calculator",
+        "Various reticle types and colors",
+        "Picture-in-Picture mode",
+        "Built-in EMMC storage (64 GB)",
+        "Standby mode",
+        "Onboard video recording and image capture",
+        "2.5 hours battery life",
+        "External power supply compatibility",
+        "Waterproof & shockproof",
+        "5-year warranty"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Detection ranges",
+      "columns": [
+        "",
+        "Human",
+        "Vehicle"
+      ],
+      "rows": [
+        [
+          "Detection",
+          "1850 m",
+          "4470 m"
+        ],
+        [
+          "Recognition",
+          "460 m",
+          "1120 m"
+        ],
+        [
+          "Identification",
+          "230 m",
+          "560 m"
+        ]
+      ],
+      "note": "Drone recognition is possible at 970m."
+    }
+  ],
+  "sensor": "320",
+  "lens_mm": 35,
+  "fov_h": 6.29,
+  "fov_v": 4.71,
+  "optical_mag": 2,
+  "weight_g": 315,
+  "size_text": "114 × 63 × 70 mm",
+  "schematic_model": "tclip",
+  "schematic_variant": "35",
+  "schematic_labels": {
+    "objective": "35 mm lens system",
+    "detector": "320 × 240 · 12 µm · NETD < 20 mK",
+    "processing": "Fast 60 Hz imaging · 1x, 2x, 4x digital zoom · Picture-in-Picture · Ballistic Calculator",
+    "storage": "Built-in EMMC storage (64 GB) · 4 hours of video",
+    "display": "1024 × 768 OLED display",
+    "eyepiece": "Long eye relief, 38 mm · no diopter adjustment needed",
+    "power": "One CR123A battery, about 2.5 hours · external power through USB Type-C",
+    "mount": "Quick-detach auto flip mount for a Picatinny rail",
+    "housing": "Waterproof and shockproof · 315 grams"
+  },
+  "video_url": null,
+  "sort_order": 170,
+  "images": [
+    "A2715"
+  ],
+  "documents": [
+    {
+      "title": "T-Clip 320/640-35 flyer",
+      "kind": "specification",
+      "file_path": "/files/irarm-t-clip-320-640-35-flyer.pdf"
+    }
+  ],
+  "related": [
+    "pvst-640-19",
+    "t-clip_640-35",
+    "pvst-320-19",
+    "pvst-640-25"
+  ]
+}

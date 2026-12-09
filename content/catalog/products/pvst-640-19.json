@@ -1,0 +1,162 @@
+{
+  "slug": "pvst-640-19",
+  "category": "mini-thermal-scope",
+  "family": "Monoculars",
+  "status": "published",
+  "name": "PVST 640-19",
+  "sku": null,
+  "summary": "Experience the power of irARM PVST 640-19 Thermal Scope. Compact, lightweight, and packed with advanced features.",
+  "seo_title": "irARM PVST 640-19 | High-Resolution Thermal Monocular",
+  "description_md": "The irARM PVST 640-19 is a high-performance thermal monocular engineered for precise LWIR imaging in a compact, ergonomic design. Featuring a 640×480 detector with a 12 µm pixel pitch, it delivers sharp, detailed thermal imagery across a 23.2° × 17.4° field of view. With 20 mm eye relief, the monocular provides comfortable and natural observation for extended use, making it ideal for professional surveillance, security patrols, tactical operations, wildlife observation, and search and rescue missions.\n\nEquipped with reliable recording capabilities, the PVST 640-19 can capture up to 1.5 hours of video, providing dependable documentation of field operations. Its thoughtfully designed housing—measuring 114 × 63 × 70 mm and weighing 235 grams—offers a balance of portability, stability, and comfort, allowing operators to use the device efficiently in both stationary and mobile applications.\n\nThe monocular is delivered as a complete kit, including the device itself, two CR123A batteries, protective cloth, and a durable carrying case, providing everything needed for immediate deployment. Built for reliability and long-term use, and backed by a two-year warranty, the PVST 640-19 combines high-resolution LWIR performance, compact portability, and practical usability. Its advanced thermal imaging capabilities make it a versatile and indispensable tool for professional users in security, industrial inspection, wildlife monitoring, tactical operations, and other applications requiring portable, high-quality thermal observation.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "640 × 480 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "23.2° (H) × 17.4° (V)"
+        ],
+        [
+          "Eye Relief",
+          "20 mm"
+        ],
+        [
+          "Memory",
+          "1.5 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, 2x CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "114 × 63 × 70 mm (4.5 × 2.5 × 2.75 in)"
+        ],
+        [
+          "Weight",
+          "235 grams"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "19 mm; F/1.0"
+        ],
+        [
+          "Optical Mag",
+          "1.0×"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 8× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancements and colorization"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "27 mK"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 2h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A or one 18650 Lithium"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi (option)"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960)"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "CMOS camera, Rangefinder"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "External battery",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Application Controls",
+        "Guided reticles"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "640",
+  "lens_mm": 19,
+  "fov_h": 23.2,
+  "fov_v": 17.4,
+  "optical_mag": 1,
+  "weight_g": 235,
+  "size_text": "114 × 63 × 70 mm",
+  "schematic_model": "mini",
+  "schematic_variant": "19",
+  "schematic_labels": {
+    "objective": "19 mm lens system · F/1.0",
+    "detector": "640 × 480 · 12 µm · NETD 27 mK",
+    "processing": "Digital Enhancements and colorization · 60 Hz",
+    "display": "Quad-VGA (1280 × 960) · active on-screen graphics",
+    "eyepiece": "Eye relief 20 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A or one 18650 Lithium · up to 2h at 20°C",
+    "connectivity": "Bluetooth 4.3, Wi-Fi (option) · USB accessories: CMOS camera, Rangefinder",
+    "housing": "114 × 63 × 70 mm · 235 grams"
+  },
+  "video_url": null,
+  "sort_order": 120,
+  "images": [
+    "A2713",
+    "A2744",
+    "A2746",
+    "A2747",
+    "A2748",
+    "A2758"
+  ],
+  "documents": [],
+  "related": [
+    "pvsf-320-09",
+    "pvsf-640-19",
+    "640-mini",
+    "mini-320-09-clip-on"
+  ]
+}

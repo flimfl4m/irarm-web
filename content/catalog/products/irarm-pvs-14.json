@@ -1,0 +1,116 @@
+{
+  "slug": "irarm-pvs-14",
+  "category": "night-vision-scope",
+  "family": "",
+  "status": "published",
+  "name": "PVS-14",
+  "sku": null,
+  "summary": "Detector Type: GEN 2/3 (no tube)",
+  "seo_title": "irARM PVS-14",
+  "description_md": "",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "GEN 2/3 (no tube)"
+        ],
+        [
+          "FoV [H × V]",
+          "40° (H) × 40° (V)"
+        ],
+        [
+          "Eye Relief",
+          "24 mm"
+        ],
+        [
+          "Package",
+          "Monocular, AA Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "110 × 51 × 57 mm"
+        ],
+        [
+          "Weight",
+          "335 grams"
+        ],
+        [
+          "Warranty",
+          "1 year"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "19 mm; F/1.0"
+        ],
+        [
+          "Optical Mag",
+          "1.0×"
+        ],
+        [
+          "Diopter Adjustment",
+          "-6 to +2 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Start up Time",
+          "< 1 sec"
+        ],
+        [
+          "Battery Life",
+          "More than 30h at 20°C"
+        ],
+        [
+          "Battery type",
+          "1 AA Battery"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "External Battery",
+        "Gain Control",
+        "Low Battery Indicator",
+        "IR Indicator"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": null,
+  "lens_mm": 19,
+  "fov_h": 40,
+  "fov_v": 40,
+  "optical_mag": 1,
+  "weight_g": 335,
+  "size_text": "110 × 51 × 57 mm",
+  "schematic_model": "pvs14",
+  "schematic_variant": "19",
+  "schematic_labels": {
+    "objective": "19 mm lens system · F/1.0 · 40° × 40° field of view",
+    "tube": "GEN 2/3 (no tube)",
+    "eyepiece": "Eye relief 24 mm · diopter adjustment −6 to +2 dpt",
+    "power": "One AA battery · more than 30h at 20°C",
+    "controls": "Gain Control · Low Battery Indicator · IR Indicator",
+    "housing": "110 × 51 × 57 mm · 335 grams"
+  },
+  "video_url": null,
+  "sort_order": 200,
+  "images": [
+    "A2768",
+    "A2769",
+    "A2770"
+  ],
+  "documents": [],
+  "related": []
+}

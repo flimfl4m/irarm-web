@@ -1,0 +1,19 @@
+@theme {
+  --color-night: #07090b; --color-bunker: #0d1114; --color-plate: #151a1e; --color-rail: #1f262b; --color-gunmetal: #2f383f;
+  --color-fog: #8e989f; --color-mist: #c9d0d4; --color-white: #f3f5f4; --color-paper: #eceFee; --color-ink: #0b1013;
+  --color-dot: #ff252c; --color-dot-deep: #c8161d; --color-amber: #f59e0b; --color-moss: #5e7355; --color-ok: #3ddc84; --color-alert: #ff6b5e;
+  --font-display: 'Saira Condensed', 'Saira Fallback', 'Arial Narrow', sans-serif;
+  --font-text: 'Roboto Variable', Roboto, Arial, sans-serif;
+  --font-mono: 'Roboto Mono Variable', 'Roboto Mono', ui-monospace, monospace;
+}
+:root {
+  --night: var(--color-night); --bunker: var(--color-bunker); --plate: var(--color-plate); --rail: var(--color-rail); --gunmetal: var(--color-gunmetal);
+  --fog: var(--color-fog); --mist: var(--color-mist); --white: var(--color-white); --paper: var(--color-paper); --ink: var(--color-ink);
+  --dot: var(--color-dot); --dot-deep: var(--color-dot-deep); --amber: var(--color-amber); --moss: var(--color-moss); --ok: var(--color-ok); --alert: var(--color-alert);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --hdr: 72px; --gut: clamp(16px, 4vw, 56px);
+}
+@font-face { font-family: 'Saira Condensed'; font-weight: 600; font-display: swap; src: url('@fontsource/saira-condensed/files/saira-condensed-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Saira Condensed'; font-weight: 700 800; font-display: swap; src: url('@fontsource/saira-condensed/files/saira-condensed-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Roboto Variable'; font-weight: 100 900; font-display: swap; src: url('@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2') format('woff2-variations'); }
+@font-face { font-family: 'Roboto Mono Variable'; font-weight: 100 700; font-display: swap; src: url('@fontsource-variable/roboto-mono/files/roboto-mono-latin-wght-normal.woff2') format('woff2-variations'); }
+@font-face { font-family: 'Saira Fallback'; src: local('Arial Narrow'), local('Liberation Sans Narrow'), local('Arial'); size-adjust: 92%; }

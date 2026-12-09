@@ -1,0 +1,63 @@
+{
+  "slug": "lrf-1800",
+  "category": "components-oem",
+  "family": "Rangefinders",
+  "status": "published",
+  "name": "LRF 1800",
+  "sku": null,
+  "summary": "The irARM LRF 1800 delivers precise distance measurements up to 1800 meters using a 905 nm laser with 3 mrad beam divergence.",
+  "seo_title": "irARM LRF 1800 – Long-Range Laser Rangefinder",
+  "description_md": "The irARM LRF 1800 is a high-performance laser rangefinder designed for precise and reliable distance measurement in the most demanding environments. With an impressive detection range of 5 to 1800 meters, it provides exceptional accuracy for both short- and long-range targeting. Operating at a wavelength of 905 nm with a 3 mrad beam divergence, the LRF 1800 ensures consistent performance across varied lighting and weather conditions.\n\nBuilt for field versatility, the device features a 17 mm aperture that enhances signal strength and accuracy even over extended distances. Despite its powerful capabilities, the LRF 1800 remains compact and lightweight—measuring only 119×48×55 mm and weighing just 142 grams—making it easy to integrate with other optical systems or carry as a standalone unit.\n\nIdeal for military, law enforcement, hunting, and industrial applications, the irARM LRF 1800 combines cutting-edge laser technology with rugged reliability. Its ergonomic design and energy-efficient operation make it a dependable choice for professionals who require fast, precise, and repeatable range data in real-world conditions.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Size",
+          "119 × 48 × 55 mm (4.7 × 1.9 × 2.2 in)"
+        ],
+        [
+          "Weight",
+          "142 g"
+        ],
+        [
+          "Range",
+          "5 m to 1800 m"
+        ],
+        [
+          "Divergence",
+          "3 mrad"
+        ],
+        [
+          "Wavelength",
+          "905 nm"
+        ],
+        [
+          "Aperture",
+          "17 mm"
+        ]
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": null,
+  "lens_mm": null,
+  "fov_h": null,
+  "fov_v": null,
+  "optical_mag": null,
+  "weight_g": 142,
+  "size_text": "119 × 48 × 55 mm",
+  "schematic_model": null,
+  "schematic_variant": null,
+  "schematic_labels": {},
+  "video_url": null,
+  "sort_order": 210,
+  "images": [
+    "A2743"
+  ],
+  "documents": [],
+  "related": [
+    "ighost-protocol",
+    "lrf-1000"
+  ]
+}

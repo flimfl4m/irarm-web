@@ -1,0 +1,470 @@
+{
+ "hawk": {
+  "25": {
+   "assembled": {
+    "base": "/assets/schematic/hawk-25-assembled.5e90ed94"
+   },
+   "exploded": {
+    "base": "/assets/schematic/hawk-25-exploded.f186b708",
+    "marks": {
+     "objective": [
+      18,
+      58.2
+     ],
+     "detector": [
+      35.7,
+      54.1
+     ],
+     "housing": [
+      51.9,
+      19.4
+     ],
+     "processing": [
+      44.4,
+      52
+     ],
+     "display": [
+      61.8,
+      51.7
+     ],
+     "eyepiece": [
+      77.8,
+      44.2
+     ],
+     "power": [
+      60.7,
+      16.9
+     ],
+     "connectivity": [
+      53.2,
+      50
+     ]
+    }
+   }
+  },
+  "35": {
+   "assembled": {
+    "base": "/assets/schematic/hawk-35-assembled.fc995001"
+   },
+   "exploded": {
+    "base": "/assets/schematic/hawk-35-exploded.ca835127",
+    "marks": {
+     "objective": [
+      19.5,
+      57.1
+     ],
+     "detector": [
+      39,
+      52.5
+     ],
+     "housing": [
+      54.5,
+      18.9
+     ],
+     "processing": [
+      47.3,
+      50.6
+     ],
+     "display": [
+      64,
+      50.4
+     ],
+     "eyepiece": [
+      79.5,
+      43.1
+     ],
+     "power": [
+      63.2,
+      16.5
+     ],
+     "connectivity": [
+      55.7,
+      48.7
+     ]
+    }
+   }
+  },
+  "50": {
+   "assembled": {
+    "base": "/assets/schematic/hawk-50-assembled.d819201e"
+   },
+   "exploded": {
+    "base": "/assets/schematic/hawk-50-exploded.c26b184b",
+    "marks": {
+     "objective": [
+      15.1,
+      68.6
+     ],
+     "detector": [
+      38.4,
+      62.3
+     ],
+     "housing": [
+      56.4,
+      22.8
+     ],
+     "processing": [
+      48.1,
+      59.7
+     ],
+     "display": [
+      67.2,
+      58.8
+     ],
+     "eyepiece": [
+      84.7,
+      49.9
+     ],
+     "power": [
+      66.9,
+      20.4
+     ],
+     "connectivity": [
+      57.8,
+      57.1
+     ]
+    }
+   }
+  },
+  "75": {
+   "assembled": {
+    "base": "/assets/schematic/hawk-75-assembled.c07de2c3"
+   },
+   "exploded": {
+    "base": "/assets/schematic/hawk-75-exploded.e8f225f3",
+    "marks": {
+     "objective": [
+      23,
+      53.2
+     ],
+     "detector": [
+      44,
+      48.6
+     ],
+     "housing": [
+      58.1,
+      17.8
+     ],
+     "processing": [
+      51.5,
+      46.9
+     ],
+     "display": [
+      66.7,
+      47
+     ],
+     "eyepiece": [
+      81,
+      40.4
+     ],
+     "power": [
+      66.4,
+      15.5
+     ],
+     "connectivity": [
+      59.2,
+      45.2
+     ]
+    }
+   }
+  }
+ },
+ "mini": {
+  "9": {
+   "assembled": {
+    "base": "/assets/schematic/mini-9-assembled.619ae202"
+   },
+   "exploded": {
+    "base": "/assets/schematic/mini-9-exploded.d12c4b0a",
+    "marks": {
+     "objective": [
+      28,
+      64.3
+     ],
+     "detector": [
+      41.2,
+      60.8
+     ],
+     "housing": [
+      56.3,
+      25
+     ],
+     "processing": [
+      52.1,
+      57.9
+     ],
+     "display": [
+      68.3,
+      56.7
+     ],
+     "eyepiece": [
+      81.5,
+      50.1
+     ],
+     "power": [
+      24.2,
+      14.1
+     ],
+     "connectivity": [
+      60.8,
+      55.6
+     ]
+    }
+   }
+  },
+  "19": {
+   "assembled": {
+    "base": "/assets/schematic/mini-19-assembled.bbee1da8"
+   },
+   "exploded": {
+    "base": "/assets/schematic/mini-19-exploded.9777529c",
+    "marks": {
+     "objective": [
+      27.5,
+      63.9
+     ],
+     "detector": [
+      41.2,
+      60.2
+     ],
+     "housing": [
+      56.2,
+      24.8
+     ],
+     "processing": [
+      52,
+      57.4
+     ],
+     "display": [
+      68,
+      56.2
+     ],
+     "eyepiece": [
+      81.1,
+      49.7
+     ],
+     "power": [
+      24.4,
+      14
+     ],
+     "connectivity": [
+      60.6,
+      55.1
+     ]
+    }
+   }
+  },
+  "25": {
+   "assembled": {
+    "base": "/assets/schematic/mini-25-assembled.da504f7f"
+   },
+   "exploded": {
+    "base": "/assets/schematic/mini-25-exploded.aacff710",
+    "marks": {
+     "objective": [
+      26.5,
+      62.9
+     ],
+     "detector": [
+      41.3,
+      59.1
+     ],
+     "housing": [
+      56,
+      24.4
+     ],
+     "processing": [
+      51.9,
+      56.3
+     ],
+     "display": [
+      67.6,
+      55.3
+     ],
+     "eyepiece": [
+      80.5,
+      48.9
+     ],
+     "power": [
+      24.9,
+      13.7
+     ],
+     "connectivity": [
+      60.3,
+      54.1
+     ]
+    }
+   }
+  }
+ },
+ "tclip": {
+  "35": {
+   "assembled": {
+    "base": "/assets/schematic/tclip-35-assembled.d7d74abc"
+   },
+   "exploded": {
+    "base": "/assets/schematic/tclip-35-exploded.764dfee0",
+    "marks": {
+     "objective": [
+      22,
+      77.3
+     ],
+     "detector": [
+      35.9,
+      73
+     ],
+     "housing": [
+      55.4,
+      40.8
+     ],
+     "processing": [
+      46.9,
+      69.7
+     ],
+     "storage": [
+      56.4,
+      66.7
+     ],
+     "display": [
+      65.7,
+      66.6
+     ],
+     "eyepiece": [
+      78.5,
+      60
+     ],
+     "power": [
+      56.8,
+      13.7
+     ],
+     "mount": [
+      53.9,
+      88.1
+     ]
+    }
+   }
+  }
+ },
+ "pvsf": {
+  "9": {
+   "assembled": {
+    "base": "/assets/schematic/pvsf-9-assembled.f17f1892"
+   },
+   "exploded": {
+    "base": "/assets/schematic/pvsf-9-exploded.d7437c05",
+    "marks": {
+     "objective": [
+      17.5,
+      60.5
+     ],
+     "nightvision": [
+      52.5,
+      84.1
+     ],
+     "detector": [
+      32.6,
+      56.4
+     ],
+     "housing": [
+      55.1,
+      21.4
+     ],
+     "processing": [
+      45.7,
+      52.7
+     ],
+     "display": [
+      61,
+      52.1
+     ],
+     "eyepiece": [
+      79.5,
+      43.5
+     ],
+     "power": [
+      28,
+      13.7
+     ]
+    }
+   }
+  },
+  "19": {
+   "assembled": {
+    "base": "/assets/schematic/pvsf-19-assembled.bdf01d77"
+   },
+   "exploded": {
+    "base": "/assets/schematic/pvsf-19-exploded.009b817b",
+    "marks": {
+     "objective": [
+      17.6,
+      60.7
+     ],
+     "nightvision": [
+      53.3,
+      84.1
+     ],
+     "detector": [
+      33.4,
+      56.4
+     ],
+     "housing": [
+      55.8,
+      21.4
+     ],
+     "processing": [
+      46.4,
+      52.7
+     ],
+     "display": [
+      61.7,
+      52.1
+     ],
+     "eyepiece": [
+      80.1,
+      43.5
+     ],
+     "power": [
+      28.9,
+      13.7
+     ]
+    }
+   }
+  }
+ },
+ "pvs14": {
+  "19": {
+   "assembled": {
+    "base": "/assets/schematic/pvs14-19-assembled.6824e6bf"
+   },
+   "exploded": {
+    "base": "/assets/schematic/pvs14-19-exploded.04b048d6",
+    "marks": {
+     "objective": [
+      12,
+      74.8
+     ],
+     "housing": [
+      54,
+      28.2
+     ],
+     "tube": [
+      52.4,
+      63.1
+     ],
+     "eyepiece": [
+      85.3,
+      53.7
+     ],
+     "power": [
+      33,
+      17.1
+     ],
+     "controls": [
+      80.6,
+      86.2
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+#!/bin/sh
+# A stand-in for `php` on a computer whose PHP has no MySQL driver: PHP 8.1 in this project's harness container.
+#   PATH="$PWD/scripts/harness/bin:$PATH" PORT=4550 npm run preview:php
+# For "php -S 127.0.0.1:PORT ..." it publishes that port on 127.0.0.1 and joins the database's network; anything else just runs.
+set -e
+root=$(cd "$(dirname "$0")/../../.." && pwd)
+port=$(sed -n "s/.*'port' *=> *\([0-9]*\).*/\1/p" "$root/public/private/config.php" | head -n 1)
+case "$1" in
+  -S)
+    listen=${2##*:}; shift 2
+    mkdir -p "$root/.preview-uploads" "$root/qa/mail"
+    docker rm -f irarm-php >/dev/null 2>&1 || true
+    exec docker run --rm --name irarm-php --network irarm_default -p "127.0.0.1:$listen:$listen" -e DB_HOST=irarm-db -e "DB_PORT=${port:-3307}" -e PHP_CLI_SERVER_WORKERS=6 \
+      -v "$root:/app" -v "$root/.preview-uploads:/app/dist/uploads" irarm-php-harness php -S "0.0.0.0:$listen" "$@" ;;
+  *) exec docker run --rm -v "$root:/app" irarm-php-harness php "$@" ;;
+esac

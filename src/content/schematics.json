@@ -1,0 +1,243 @@
+{
+  "hawk": {
+    "label": "Hawk rifle scope",
+    "variants": [
+      "25",
+      "35",
+      "50",
+      "75"
+    ],
+    "parts": [
+      {
+        "key": "objective",
+        "title": "Objective lens",
+        "text": "25, 35, 50 or 75 mm lens system · F/1.00"
+      },
+      {
+        "key": "detector",
+        "title": "Thermal detector",
+        "text": "320 × 240 or 640 × 480 · 12 µm"
+      },
+      {
+        "key": "housing",
+        "title": "Housing, controls and mount",
+        "text": "On screen controls · Graphic Shot Counter · Graphic Compass"
+      },
+      {
+        "key": "processing",
+        "title": "Image processing",
+        "text": "Digital Enhancement · 60 Hz refresh rate"
+      },
+      {
+        "key": "display",
+        "title": "Display",
+        "text": "Quad-VGA (1280 × 960) FLCOS · active on-screen graphics"
+      },
+      {
+        "key": "eyepiece",
+        "title": "Eyepiece",
+        "text": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt"
+      },
+      {
+        "key": "power",
+        "title": "Power",
+        "text": "Two CR123A 3V Lithium batteries · up to 4h at 20°C"
+      },
+      {
+        "key": "connectivity",
+        "title": "Wireless and recording",
+        "text": "Bluetooth 4.3, Wi-Fi · USB video stream · 4 hours of video"
+      }
+    ]
+  },
+  "mini": {
+    "label": "Mini monocular",
+    "variants": [
+      "9",
+      "19",
+      "25"
+    ],
+    "parts": [
+      {
+        "key": "objective",
+        "title": "Objective lens",
+        "text": "9.1, 19 or 25 mm lens system · F/1.0"
+      },
+      {
+        "key": "detector",
+        "title": "Thermal detector",
+        "text": "320 × 240 or 640 × 480 · 12 µm"
+      },
+      {
+        "key": "housing",
+        "title": "Housing and controls",
+        "text": "On screen controls · Application Controls · Guided reticles"
+      },
+      {
+        "key": "processing",
+        "title": "Image processing",
+        "text": "Digital Enhancements and colorization · 60 Hz"
+      },
+      {
+        "key": "display",
+        "title": "Display",
+        "text": "Quad-VGA (1280 × 960) · active on-screen graphics"
+      },
+      {
+        "key": "eyepiece",
+        "title": "Eyepiece",
+        "text": "Eye relief 20 mm · diopter adjustment −5 to +5 dpt"
+      },
+      {
+        "key": "power",
+        "title": "Power",
+        "text": "Two CR123A or one 18650 Lithium"
+      },
+      {
+        "key": "connectivity",
+        "title": "Wireless and USB",
+        "text": "Bluetooth 4.3, Wi-Fi (option) · USB accessories: CMOS camera, Rangefinder"
+      }
+    ]
+  },
+  "tclip": {
+    "label": "T-Clip clip-on",
+    "variants": [
+      "35"
+    ],
+    "parts": [
+      {
+        "key": "objective",
+        "title": "Objective lens",
+        "text": "35 mm lens system"
+      },
+      {
+        "key": "detector",
+        "title": "Thermal detector",
+        "text": "12 µm thermal detector · NETD < 20 mK"
+      },
+      {
+        "key": "housing",
+        "title": "Housing",
+        "text": "Waterproof and shockproof · 315 grams"
+      },
+      {
+        "key": "processing",
+        "title": "Image processing",
+        "text": "Fast 60 Hz imaging · digital zoom · Picture-in-Picture · Ballistic Calculator"
+      },
+      {
+        "key": "storage",
+        "title": "Storage",
+        "text": "Built-in EMMC storage (64 GB) · 4 hours of video"
+      },
+      {
+        "key": "display",
+        "title": "Display",
+        "text": "1024 × 768 OLED display"
+      },
+      {
+        "key": "eyepiece",
+        "title": "Eyepiece",
+        "text": "Long eye relief, 38 mm · no diopter adjustment needed"
+      },
+      {
+        "key": "power",
+        "title": "Power",
+        "text": "One CR123A battery, about 2.5 hours · external power through USB Type-C"
+      },
+      {
+        "key": "mount",
+        "title": "Mount",
+        "text": "Quick-detach auto flip mount for a Picatinny rail"
+      }
+    ]
+  },
+  "pvsf": {
+    "label": "PVSF fusion scope",
+    "variants": [
+      "9",
+      "19"
+    ],
+    "parts": [
+      {
+        "key": "objective",
+        "title": "Objective lens",
+        "text": "9.1 or 19 mm lens system · F/1.0"
+      },
+      {
+        "key": "nightvision",
+        "title": "Night vision channel",
+        "text": "Fused with the thermal image"
+      },
+      {
+        "key": "detector",
+        "title": "Thermal detector",
+        "text": "320 × 240 or 640 × 480 · 12 µm"
+      },
+      {
+        "key": "housing",
+        "title": "Housing",
+        "text": "175 × 71 × 87 mm · 442 grams"
+      },
+      {
+        "key": "processing",
+        "title": "Image processing",
+        "text": "Digital Enhancements and colorization · 60 Hz"
+      },
+      {
+        "key": "display",
+        "title": "Display",
+        "text": "Quad-VGA (1280 × 960) · active on-screen graphics"
+      },
+      {
+        "key": "eyepiece",
+        "title": "Eyepiece",
+        "text": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt"
+      },
+      {
+        "key": "power",
+        "title": "Power",
+        "text": "Two CR123A or one 18650 Lithium"
+      }
+    ]
+  },
+  "pvs14": {
+    "label": "PVS-14 night vision monocular",
+    "variants": [
+      "19"
+    ],
+    "parts": [
+      {
+        "key": "objective",
+        "title": "Objective lens",
+        "text": "19 mm lens system · F/1.0 · 40° × 40° field of view"
+      },
+      {
+        "key": "housing",
+        "title": "Housing",
+        "text": "110 × 51 × 57 mm · 335 grams"
+      },
+      {
+        "key": "tube",
+        "title": "Tube housing",
+        "text": "GEN 2/3 (no tube)"
+      },
+      {
+        "key": "eyepiece",
+        "title": "Eyepiece",
+        "text": "Eye relief 24 mm · diopter adjustment −6 to +2 dpt"
+      },
+      {
+        "key": "power",
+        "title": "Power",
+        "text": "One AA battery · more than 30h at 20°C"
+      },
+      {
+        "key": "controls",
+        "title": "Controls",
+        "text": "Gain Control · Low Battery Indicator · IR Indicator"
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "slug": "320-mini",
+  "category": "mini-thermal-scope",
+  "family": "Monoculars",
+  "status": "published",
+  "name": "320-Mini",
+  "sku": null,
+  "summary": "Discover the power of irARM 320-Mini Thermal Scope. Compact design, exceptional performance.",
+  "seo_title": "irARM 320-Mini Thermal Scope | Compact & Exceptional",
+  "description_md": "Introducing the irARM 320-Mini Thermal Scope, a compact and versatile thermal imaging device that excels in professional applications. With a 320 × 240 12 µm detector type, this scope delivers impressive thermal imaging capabilities.\n\nThe irARM 320-Mini features a 9.1 mm lens system with a 1.0× optical magnification and offers continuous 1× to 4× digital zoom, providing clear and adaptable thermal imaging. It includes digital enhancement and colorization for improved image clarity in various conditions.\n\nBoasting an Eye Relief of 20 mm and a Field of View measuring 24.18° (H) × 18.13° (V), it offers a comfortable and expansive viewing experience. This compact unit can store up to 1,000 images and 1.5 hours of video, making it suitable for professionals on the move. The package includes a monocular, 2x CR123A batteries, a cloth, and a durable case. Weighing just 235 grams and measuring 114 × 63 × 70 mm (4.5 × 2.5 × 2.75 in), it’s designed for portability.\n\nConnectivity options include Bluetooth 4.3 and optional Wi-Fi, with support for USB accessories like a CMOS camera or rangefinder. The Quad-VGA (1280 × 960) display with active on-screen graphics operates at a responsive 60 Hz refresh rate.\n\nThe irARM 320-Mini offers versatility with options such as an external battery, USB video streaming, Wi-Fi video streaming, graphic shot counter, graphic compass, on-screen controls, application controls, and guided reticles. Backed by a 2-year warranty, it’s the ideal choice for professionals seeking compact yet powerful thermal imaging technology.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "320 × 240 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "24.18° (H) × 18.13° (V)"
+        ],
+        [
+          "Eye Relief",
+          "20 mm"
+        ],
+        [
+          "Memory",
+          "Up to 1,000 images and 1.5 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, 2x CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "114 × 63 × 70 mm (4.5 × 2.5 × 2.75 in)"
+        ],
+        [
+          "Weight",
+          "235 grams"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "9.1 mm; F/1.0"
+        ],
+        [
+          "Optical Mag",
+          "1.0×"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 4× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancements and colorization"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "27 mK"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 2h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A or one 18650 Lithium"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi (option)"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960)"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "CMOS camera, Rangefinder"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "External battery",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Application Controls",
+        "Guided reticles"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "320",
+  "lens_mm": 9.1,
+  "fov_h": 24.18,
+  "fov_v": 18.13,
+  "optical_mag": 1,
+  "weight_g": 235,
+  "size_text": "114 × 63 × 70 mm",
+  "schematic_model": "mini",
+  "schematic_variant": "9",
+  "schematic_labels": {
+    "objective": "9.1 mm lens system · F/1.0",
+    "detector": "320 × 240 · 12 µm · NETD 27 mK",
+    "processing": "Digital Enhancements and colorization · 60 Hz",
+    "display": "Quad-VGA (1280 × 960) · active on-screen graphics",
+    "eyepiece": "Eye relief 20 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A or one 18650 Lithium · up to 2h at 20°C",
+    "connectivity": "Bluetooth 4.3, Wi-Fi (option) · USB accessories: CMOS camera, Rangefinder",
+    "housing": "114 × 63 × 70 mm · 235 grams"
+  },
+  "video_url": null,
+  "sort_order": 100,
+  "images": [
+    "A2742",
+    "A2761",
+    "A2762",
+    "A2763",
+    "A2764",
+    "A2765",
+    "A2766",
+    "A2767"
+  ],
+  "documents": [],
+  "related": [
+    "640-mini",
+    "pvsf-320-09",
+    "t-clip_320-35",
+    "pvst-640-25"
+  ]
+}

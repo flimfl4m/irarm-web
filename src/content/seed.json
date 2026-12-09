@@ -1,0 +1,191 @@
+{
+ "counts": {
+  "hawk-thermal-scope-line": 8,
+  "mini-thermal-scope": 11,
+  "night-vision-scope": 1,
+  "components-oem": 3
+ },
+ "lines": [
+  {
+   "slug": "hawk-thermal-scope-line",
+   "name": "Hawk Thermal Scope Line"
+  },
+  {
+   "slug": "mini-thermal-scope",
+   "name": "Mini Thermal Scope Line"
+  },
+  {
+   "slug": "night-vision-scope",
+   "name": "Night Vision Scope Line"
+  },
+  {
+   "slug": "components-oem",
+   "name": "Components and OEM"
+  }
+ ],
+ "hawk": [
+  {
+   "slug": "hawk-640-25",
+   "name": "Hawk 640-25",
+   "family": "Hawk 640",
+   "sensor": "640",
+   "lens": 25,
+   "fovH": 17.6,
+   "fovV": 13.2,
+   "mag": 1.1,
+   "weight": 742,
+   "size": "175 × 71 × 87 mm",
+   "variant": "25"
+  },
+  {
+   "slug": "hawk-640-35",
+   "name": "Hawk 640-35",
+   "family": "Hawk 640",
+   "sensor": "640",
+   "lens": 35,
+   "fovH": 12.6,
+   "fovV": 9.4,
+   "mag": 1.5,
+   "weight": 782,
+   "size": "196 × 71 × 87 mm",
+   "variant": "35"
+  },
+  {
+   "slug": "hawk-640-50",
+   "name": "Hawk 640-50",
+   "family": "Hawk 640",
+   "sensor": "640",
+   "lens": 50,
+   "fovH": 8.8,
+   "fovV": 6.6,
+   "mag": 2.1,
+   "weight": 837,
+   "size": "197 × 71 × 87 mm",
+   "variant": "50"
+  },
+  {
+   "slug": "hawk-640-75",
+   "name": "Hawk 640-75",
+   "family": "Hawk 640",
+   "sensor": "640",
+   "lens": 75,
+   "fovH": 5.9,
+   "fovV": 4.4,
+   "mag": 3.2,
+   "weight": 1010,
+   "size": "225 × 89 × 89 mm",
+   "variant": "75"
+  },
+  {
+   "slug": "hawk-320-25",
+   "name": "Hawk 320-25",
+   "family": "Hawk 320",
+   "sensor": "320",
+   "lens": 25,
+   "fovH": 8.8,
+   "fovV": 6.6,
+   "mag": 2.1,
+   "weight": 742,
+   "size": "175 × 71 × 87 mm",
+   "variant": "25"
+  },
+  {
+   "slug": "hawk-320-35",
+   "name": "Hawk 320-35",
+   "family": "Hawk 320",
+   "sensor": "320",
+   "lens": 35,
+   "fovH": 6.3,
+   "fovV": 4.7,
+   "mag": 3.2,
+   "weight": 782,
+   "size": "196 × 71 × 87 mm",
+   "variant": "35"
+  },
+  {
+   "slug": "hawk-320-50",
+   "name": "Hawk 320-50",
+   "family": "Hawk 320",
+   "sensor": "320",
+   "lens": 50,
+   "fovH": 4.4,
+   "fovV": 3.3,
+   "mag": 4.2,
+   "weight": 837,
+   "size": "197 × 71 × 87 mm",
+   "variant": "50"
+  },
+  {
+   "slug": "hawk-320-75",
+   "name": "Hawk 320-75",
+   "family": "Hawk 320",
+   "sensor": "320",
+   "lens": 75,
+   "fovH": 2.9,
+   "fovV": 2.2,
+   "mag": 6.4,
+   "weight": 1010,
+   "size": "225 × 89 × 89 mm",
+   "variant": "75"
+  }
+ ],
+ "posts": [
+  {
+   "section": "blog",
+   "slug": "irarm-hemus-2026",
+   "title": "irARM™ at HEMUS 2026: Thermal Imaging Comes Home to Plovdiv",
+   "excerpt": "Field Report // HEMUS 2026 // Plovdiv, Bulgaria This week the irARM™ team is on the exhibition floor at HEMUS 2026, the international defence, antiterrorism…",
+   "date": "June 5, 2026",
+   "cover": {
+    "path_base": "/assets/news/irarm-hemus-2026/cover.d670bd2a",
+    "ext": "webp",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "alt": "The irARM stand at HEMUS 2026 in Plovdiv"
+   }
+  },
+  {
+   "section": "blog",
+   "slug": "thermal-cores-and-ai-vision-for-dominance",
+   "title": "The Evolution of Compact Thermal Cores and AI‑Enhanced Multi‑Spectrum Vision for Tactical Dominance",
+   "excerpt": "Over the last decade, thermal imaging has become widespread. Today, tactical dominance is no longer about who detects it first, but who understands it first…",
+   "date": "March 11, 2026",
+   "cover": {
+    "path_base": "/assets/news/thermal-cores-and-ai-vision-for-dominance/cover.fed73a6b",
+    "ext": "webp",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 630,
+    "alt": "A compact thermal core projecting an outlined human figure"
+   }
+  },
+  {
+   "section": "blog",
+   "slug": "thermal-imaging-for-vehicle-safety",
+   "title": "Thermal Imaging for Vehicle Safety: How irARM™ Thermal Cores Improve Pedestrian Detection",
+   "excerpt": "Introduction Pedestrian safety is an ever-growing concern for vehicle manufacturers, especially as the number of pedestrian-related accidents continues to rise. According to various studies, a…",
+   "date": "March 18, 2025",
+   "cover": {
+    "path_base": "/assets/news/thermal-imaging-for-vehicle-safety/cover.e2f761c9",
+    "ext": "webp",
+    "widths": [
+     480,
+     800,
+     1200
+    ],
+    "width": 1200,
+    "height": 600,
+    "alt": "A thermal view of the road from the driver’s seat"
+   }
+  }
+ ]
+}

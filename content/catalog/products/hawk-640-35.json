@@ -1,0 +1,159 @@
+{
+  "slug": "hawk-640-35",
+  "category": "hawk-thermal-scope-line",
+  "family": "Hawk 640",
+  "status": "published",
+  "name": "Hawk 640-35",
+  "sku": null,
+  "summary": "Stay ahead of the game with irARM Hawk 640-35 Thermal Scope. Capture, share, and conquer the great outdoors.",
+  "seo_title": "irARM Hawk 640-35 Thermal Scope | Stay Ahead",
+  "description_md": "Introducing the irARM Hawk 640-35 Thermal Scope, the perfect accessory for outdoor enthusiasts and hunters. With its advanced detector technology, this monocular delivers a crystal-clear 640 x 480 resolution and a wide field of view of 12.6° x 9.4° for a precise viewing experience. The lens system features a 35 mm aperture with an optical magnification of 1.5x, and an 8x continuous digital zoom for close-up precision. The diopter adjustment of -5 to +5 dpt allows you to customize the view according to your vision.\n\nThis thermal scope features wireless connectivity with Bluetooth 4.3 and Wi-Fi for easy data sharing and live streaming. The display is a Quad-VGA FLCOS with active on-screen graphics and a refresh rate of 60 Hz. It supports USB accessories such as a rangefinder or an external battery. You can also control this device through an Android and iOS app.\n\nWith up to 4 hours of video memory, you can capture and record your outdoor adventures and store them for later viewing. The built-in battery charging feature ensures you never miss a shot while the USB video stream and Wi-Fi video stream features allow you to share your experiences with your friends and family. With on-screen controls, a graphic shot counter, and a graphic compass, this thermal scope is an essential tool for any outdoor enthusiast.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "640 × 480 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "12.6° (H) × 9.4° (V)"
+        ],
+        [
+          "Eye Relief",
+          "25 mm"
+        ],
+        [
+          "Memory",
+          "4 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "196 × 71 × 87 mm (6.9 × 2.8 × 3.4 in)"
+        ],
+        [
+          "Weight",
+          "782 grams"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "35 mm; F/1.00"
+        ],
+        [
+          "Optical Mag",
+          "1.5x"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 8× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancement"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 4h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A 3V Lithium battery"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960) FLCOS"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "Rangefinder / External battery"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "Battery charging",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Android and iOS App"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "640",
+  "lens_mm": 35,
+  "fov_h": 12.6,
+  "fov_v": 9.4,
+  "optical_mag": 1.5,
+  "weight_g": 782,
+  "size_text": "196 × 71 × 87 mm",
+  "schematic_model": "hawk",
+  "schematic_variant": "35",
+  "schematic_labels": {
+    "objective": "35 mm lens system · F/1.00",
+    "detector": "640 × 480 · 12 µm",
+    "processing": "Digital Enhancement · 60 Hz refresh rate",
+    "connectivity": "Bluetooth 4.3, Wi-Fi · USB video stream · 4 hours of video",
+    "display": "Quad-VGA (1280 × 960) FLCOS · active on-screen graphics",
+    "eyepiece": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A 3V Lithium batteries · up to 4h at 20°C",
+    "housing": "196 × 71 × 87 mm · 782 grams · On screen controls"
+  },
+  "video_url": null,
+  "sort_order": 20,
+  "images": [
+    "A2729",
+    "A2728",
+    "A2730",
+    "A2719",
+    "A2720",
+    "A2721",
+    "A2722",
+    "A2723"
+  ],
+  "documents": [],
+  "related": [
+    "hawk-320-75",
+    "hawk-640-50",
+    "hawk-320-50",
+    "hawk-320-25"
+  ]
+}

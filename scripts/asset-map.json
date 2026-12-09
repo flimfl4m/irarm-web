@@ -1,0 +1,989 @@
+{
+ "A2709": {
+  "file": "assets/1e09ee9867354044.jpg",
+  "width": 1366,
+  "height": 3880,
+  "alt": "Home page screenshot",
+  "source": null
+ },
+ "A2710": {
+  "file": "assets/9744d8d3d8e8f5e8.webp",
+  "width": 230,
+  "height": 103,
+  "alt": "logo_irARM_white",
+  "source": "https://irarm.com/wp-content/uploads/elementor/thumbs/logo_irARM_white-rt9bvho51kruw49ipprag8atespth4kyknoza9bmva.webp"
+ },
+ "A2711": {
+  "file": "assets/ae704b2c189fb85f.png",
+  "width": 35,
+  "height": 35,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2022/02/irARM-logo-red-dot.png"
+ },
+ "A2712": {
+  "file": "assets/7c5212e2b6dde043.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Psvf Image From Pdf",
+  "source": "https://irarm.com/wp-content/uploads/2025/10/PSVF-image-from-PDF.webp"
+ },
+ "A2713": {
+  "file": "assets/7448d41a1d0face3.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Front view",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-frontview.webp"
+ },
+ "A2714": {
+  "file": "assets/3cc0d8f2cf9f02c1.webp",
+  "width": 1080,
+  "height": 1080,
+  "alt": "Irarm Mini Clip On shot from the side",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-04-1.webp"
+ },
+ "A2715": {
+  "file": "assets/c1edc6d1ec1eaea2.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Tclip True",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/Tclip-true.webp"
+ },
+ "A2716": {
+  "file": "assets/9854b77bb26f4d26.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 320 50",
+  "source": "https://irarm.com/wp-content/uploads/2023/09/hawk-320-50-1.webp"
+ },
+ "A2717": {
+  "file": "assets/254c08081f60261b.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 320-50 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-320-50.jpg"
+ },
+ "A2718": {
+  "file": "assets/2d044fd354641891.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 320-50 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-320-50-1.jpg"
+ },
+ "A2719": {
+  "file": "assets/d0f944733d1fa64f.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-50 - Image 4",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG044.jpeg"
+ },
+ "A2720": {
+  "file": "assets/3fedc6d4c98a6fae.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-50 - Image 5",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG043.jpeg"
+ },
+ "A2721": {
+  "file": "assets/c5a1e6c18056518a.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-50 - Image 6",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG042.jpeg"
+ },
+ "A2722": {
+  "file": "assets/b7e3e0533e411b82.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-50 - Image 7",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG041-2.jpeg"
+ },
+ "A2723": {
+  "file": "assets/4cc133e62e973afa.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-50 - Image 9",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG039.jpeg"
+ },
+ "A2724": {
+  "file": "assets/882df44caa65ee34.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Thermal Scope Hawk 320 50 In The Wood",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/thermal-scope-hawk-320-50-in-the-wood.webp"
+ },
+ "A2725": {
+  "file": "assets/260daf9e6a2046db.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Scope Hawk 320 50 In The Wood Sideview",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/scope-hawk-320-50-in-the-wood-sideview.webp"
+ },
+ "A2726": {
+  "file": "assets/e067d2ef940f34dd.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Thermal Scope Hawk 320 50 Mounted On A Rifle",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/thermal-scope-hawk-320-50-mounted-on-a-rifle.webp"
+ },
+ "A2727": {
+  "file": "assets/d48f334324f2db4c.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 320 75",
+  "source": "https://irarm.com/wp-content/uploads/2023/09/hawk-320-75.webp"
+ },
+ "A2728": {
+  "file": "assets/f786eef5d940e242.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 640-35 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-35-2.jpg"
+ },
+ "A2729": {
+  "file": "assets/186ce295e1a3ee77.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 640 35",
+  "source": "https://irarm.com/wp-content/uploads/2023/09/hawk-640-35-1.webp"
+ },
+ "A2730": {
+  "file": "assets/caec5aeae0bde32d.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 640-35 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-35-1.jpg"
+ },
+ "A2731": {
+  "file": "assets/b1ee793f33c0ac0b.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 640-50 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-50-2.jpg"
+ },
+ "A2732": {
+  "file": "assets/40fed9cac7f7135a.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 640 25",
+  "source": "https://irarm.com/wp-content/uploads/2023/09/hawk-640-25.webp"
+ },
+ "A2733": {
+  "file": "assets/91500bb7c4c813e1.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 640-50 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-50-1.jpg"
+ },
+ "A2734": {
+  "file": "assets/0bd44203fbc14c9c.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 4",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG052.jpeg"
+ },
+ "A2735": {
+  "file": "assets/eb6571f1a1fd8be6.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 5",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG051.jpeg"
+ },
+ "A2736": {
+  "file": "assets/81ed9b9c97faec49.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 6",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG050.jpeg"
+ },
+ "A2737": {
+  "file": "assets/80f92156f268b302.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 7",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG049.jpeg"
+ },
+ "A2738": {
+  "file": "assets/f2fd216069d447e8.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 8",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG048.jpeg"
+ },
+ "A2739": {
+  "file": "assets/5fc8a676d74284db.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 9",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG047.jpeg"
+ },
+ "A2740": {
+  "file": "assets/73402b9f7efaa3c8.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 10",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG046.jpeg"
+ },
+ "A2741": {
+  "file": "assets/7596383793afc475.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-50 - Image 11",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG045.jpeg"
+ },
+ "A2742": {
+  "file": "assets/a36610d15da824d1.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 320 Thermal Scope Frontside View",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-320-thermal-scope-frontside-view.webp"
+ },
+ "A2743": {
+  "file": "assets/7ae6c8fca6599b4d.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Lrf 1000 And 1800 From Pdf",
+  "source": "https://irarm.com/wp-content/uploads/2025/10/LRF-1000-and-1800-from-PDF.webp"
+ },
+ "A2744": {
+  "file": "assets/051ec949bef47872.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Backview",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-backview.webp"
+ },
+ "A2745": {
+  "file": "assets/345af8cc85f88004.png",
+  "width": 1600,
+  "height": 1200,
+  "alt": "iGhost Protocol",
+  "source": "https://irarm.com/wp-content/uploads/2022/02/Box-View.png"
+ },
+ "A2746": {
+  "file": "assets/d4355263d6f330aa.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Mounted Sideview Left",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-mounted-sideview-left.webp"
+ },
+ "A2747": {
+  "file": "assets/42d609071a33d65b.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Mounted Sideview Right",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-mounted-sideview-right.webp"
+ },
+ "A2748": {
+  "file": "assets/000fe6c9a277a354.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Mounted Sideview Back",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-mounted-sideview-back.webp"
+ },
+ "A2749": {
+  "file": "assets/45bde3f997e793ee.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Sideview Right",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-sideview-right.webp"
+ },
+ "A2750": {
+  "file": "assets/f338a14db61ff8a8.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Sideview Left",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-sideview-left.webp"
+ },
+ "A2751": {
+  "file": "assets/5b68b3047aa995eb.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Mounted Backview Top",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-mounted-backview-top.webp"
+ },
+ "A2752": {
+  "file": "assets/9dd7980e1e4b2c2d.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Thermal Scope Mounted Frontview Top",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-thermal-scope-mounted-frontview-top.webp"
+ },
+ "A2753": {
+  "file": "assets/c51aad349e01141c.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Helmet Mount",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-helmet-mount.webp"
+ },
+ "A2754": {
+  "file": "assets/c846d479f09e5b5c.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Helmet Mount Sideview 1",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-helmet-mount-sideView-1.webp"
+ },
+ "A2755": {
+  "file": "assets/9a0b968690e189d1.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Helmet Mount Front",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-helmet-mount-front.webp"
+ },
+ "A2756": {
+  "file": "assets/818f2dffac9fa67d.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Helmet Mount Top",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-helmet-mount-top.webp"
+ },
+ "A2757": {
+  "file": "assets/2cf5b3b8c7fdc02a.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 640 Helmet Mount Sideview 2",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-640-helmet-mount-sideView-2.webp"
+ },
+ "A2758": {
+  "file": "assets/2ad0975c58b089eb.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Irarm 640 Mini Mounted On A Helmet",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/irARM-640-Mini-mounted-on-a-helmet.webp"
+ },
+ "A2759": {
+  "file": "assets/3d417d4391ee1d1c.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Irarm Mini On A Woman's Head",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/irARM-640-Mini-on-a-womans-head.webp"
+ },
+ "A2760": {
+  "file": "assets/a66eb48f9a8d6652.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Irarm 640 Mini On A Woman's Helmet",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/irARM-640-Mini-on-a-womans-helmet.webp"
+ },
+ "A2761": {
+  "file": "assets/b3d4bd95f120ca71.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 320 Thermal Scope Frontside Tilted View",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-320-thermal-scope-frontside-tilted-view.webp"
+ },
+ "A2762": {
+  "file": "assets/80df5b9fcdccdb89.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 320 Thermal Scope Backside View",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-320-thermal-scope-backside-view.webp"
+ },
+ "A2763": {
+  "file": "assets/1237507ecdb6c353.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 320 Thermal Scope Topview",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-320-thermal-scope-topview.webp"
+ },
+ "A2764": {
+  "file": "assets/da02e1db1dd7e1a9.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 320 Thermal Scope Sideview",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-320-thermal-scope-sideview.webp"
+ },
+ "A2765": {
+  "file": "assets/e918588bde7a42cf.webp",
+  "width": 1000,
+  "height": 1000,
+  "alt": "Mini 320 Thermal Scope Frontview Copy",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/mini-320-thermal-scope-frontview-copy.webp"
+ },
+ "A2766": {
+  "file": "assets/9cbf2bf8756601bb.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Irarm Mini In The Forest",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/irARM-Mini-in-the-forest.webp"
+ },
+ "A2767": {
+  "file": "assets/a2f19dcb956f717f.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Irarm Mini On A fallen tree in the wood",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/irARM-Mini-on-a-cutted-wood.webp"
+ },
+ "A2768": {
+  "file": "assets/730dc8cb0e0282f0.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "irARM PVS-14",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/PVS-14.webp"
+ },
+ "A2769": {
+  "file": "assets/bfa522e48ca27e3c.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "irARM PVS-14 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/PVS-14-2.webp"
+ },
+ "A2770": {
+  "file": "assets/e1c5f47a467a6deb.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "irARM PVS-14 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/PVS-14-3.webp"
+ },
+ "A2771": {
+  "file": "assets/7240141ff8f97769.webp",
+  "width": 398,
+  "height": 159,
+  "alt": "irARM Hawk 320-25 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/hawk-640-25-2.webp"
+ },
+ "A2772": {
+  "file": "assets/e566ae5ea08c8ab0.webp",
+  "width": 766,
+  "height": 471,
+  "alt": "irARM Hawk 320-25 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/hawk-640-25-.webp"
+ },
+ "A2773": {
+  "file": "assets/b1b8e1d2023cdeca.webp",
+  "width": 766,
+  "height": 471,
+  "alt": "irARM Hawk 640-75 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/hawk-640-75-.webp"
+ },
+ "A2774": {
+  "file": "assets/373a6dd46d32f8dc.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 640 75 Top View",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-75-top-view.webp"
+ },
+ "A2775": {
+  "file": "assets/fea8ab82d5098330.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 640 75 Wood Capture",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-75-wood-capture.webp"
+ },
+ "A2776": {
+  "file": "assets/0fe0d0b6a014560d.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 640 75 Side View",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-75-side-view.webp"
+ },
+ "A2777": {
+  "file": "assets/a532c17fd2e8dd18.webp",
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk 640 75",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-75.webp"
+ },
+ "A2778": {
+  "file": "assets/092882c06fc7f61d.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-75 - Image 7",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG058.jpeg"
+ },
+ "A2779": {
+  "file": "assets/7be4df1f3972e2bf.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-75 - Image 8",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG057.jpeg"
+ },
+ "A2780": {
+  "file": "assets/ec45fa14d20a6dde.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-75 - Image 9",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG056.jpeg"
+ },
+ "A2781": {
+  "file": "assets/a5bc9a396e3b5d31.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-75 - Image 10",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG055.jpeg"
+ },
+ "A2782": {
+  "file": "assets/8c53d018a5635d9c.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-75 - Image 11",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG054.jpeg"
+ },
+ "A2783": {
+  "file": "assets/8be195a58531f724.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 640-75 - Image 12",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG053.jpeg"
+ },
+ "A2784": {
+  "file": "assets/6032eaffaac6928e.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 320-35 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-320-35-3-1.jpg"
+ },
+ "A2785": {
+  "file": "assets/aee343c9ef9ff9ce.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 320-35 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-320-35-1.jpg"
+ },
+ "A2786": {
+  "file": "assets/f281d4a18ef0ccf4.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 4",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG065.jpeg"
+ },
+ "A2787": {
+  "file": "assets/d3ee86858c002e33.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 5",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG074.jpeg"
+ },
+ "A2788": {
+  "file": "assets/2f1758a766cc9ad6.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 6",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG073.jpeg"
+ },
+ "A2789": {
+  "file": "assets/7f108179ac72a939.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 7",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG072.jpeg"
+ },
+ "A2790": {
+  "file": "assets/f0688d4ca10330dd.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 8",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG071.jpeg"
+ },
+ "A2791": {
+  "file": "assets/d984945bf0578ce7.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 9",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG070.jpeg"
+ },
+ "A2792": {
+  "file": "assets/f0a7477e0609c8fa.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 10",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG069.jpeg"
+ },
+ "A2793": {
+  "file": "assets/efb6361e010444c0.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 11",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG068.jpeg"
+ },
+ "A2794": {
+  "file": "assets/1461d0570cf9712f.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 12",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG067.jpeg"
+ },
+ "A2795": {
+  "file": "assets/de184a86b3ae2913.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-35 - Image 13",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG066.jpeg"
+ },
+ "A2796": {
+  "file": "assets/f8d234b1c70b269b.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 320-75 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-320-75-2.jpg"
+ },
+ "A2797": {
+  "file": "assets/b212d65f44c6508f.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 320-75 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-320-75-1.jpg"
+ },
+ "A2798": {
+  "file": "assets/bcea464d3c41288b.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 4",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG064.jpeg"
+ },
+ "A2799": {
+  "file": "assets/476893b51799c5cb.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 5",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG063.jpeg"
+ },
+ "A2800": {
+  "file": "assets/f48233127ef986c9.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 6",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG062.jpeg"
+ },
+ "A2801": {
+  "file": "assets/a3639ea38438c4cb.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 7",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG061.jpeg"
+ },
+ "A2802": {
+  "file": "assets/7b6cfde958a3bf69.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 8",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG060.jpeg"
+ },
+ "A2803": {
+  "file": "assets/b4d3c1938be83a1b.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 9",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG059.jpeg"
+ },
+ "A2804": {
+  "file": "assets/c19ebcba6b021b54.jpg",
+  "width": 640,
+  "height": 480,
+  "alt": "irARM Hawk 320-75 - Image 10",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/IMG038.jpeg"
+ },
+ "A2805": {
+  "file": "assets/d3ae66ae784d6ede.webp",
+  "width": 1080,
+  "height": 1080,
+  "alt": "Irarm Mini Clip On 03",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-03-1.webp"
+ },
+ "A2806": {
+  "file": "assets/0a2a441574b60217.webp",
+  "width": 1080,
+  "height": 1080,
+  "alt": "Irarm Mini Clip On 02",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-02-1.webp"
+ },
+ "A2807": {
+  "file": "assets/5259c3525f269b34.webp",
+  "width": 1080,
+  "height": 1080,
+  "alt": "Irarm Mini Clip On 01",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-01-1.webp"
+ },
+ "A2808": {
+  "file": "assets/0187e5abcd26ac31.webp",
+  "width": 1080,
+  "height": 1080,
+  "alt": "Irarm Mini Clip On 05",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-05-1.webp"
+ },
+ "A2809": {
+  "file": "assets/61ba857cfc97b656.webp",
+  "width": 1280,
+  "height": 1280,
+  "alt": "Irarm Mini Clip On On Rifle 04",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-on-rifle-04.webp"
+ },
+ "A2810": {
+  "file": "assets/0c43ec23aa39fa3d.webp",
+  "width": 1280,
+  "height": 1280,
+  "alt": "Irarm Mini Clip On On Rifle 03",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-on-rifle-03.webp"
+ },
+ "A2811": {
+  "file": "assets/87e9f5164d688fff.webp",
+  "width": 1280,
+  "height": 1280,
+  "alt": "Irarm Mini Clip On On Rifle 02",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-on-rifle-02.webp"
+ },
+ "A2812": {
+  "file": "assets/66c3e4180f618b18.webp",
+  "width": 1280,
+  "height": 1280,
+  "alt": "Irarm Mini Clip On On Rifle",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/irARM-Mini-Clip-on-on-rifle.webp"
+ },
+ "A2813": {
+  "file": "assets/5b2d5a57eb412d40.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 640-25 - Image 2",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-25-2.jpg"
+ },
+ "A2814": {
+  "file": "assets/0af689d74a752767.jpg",
+  "width": 800,
+  "height": 500,
+  "alt": "irARM Hawk 640-25 - Image 3",
+  "source": "https://irarm.com/wp-content/uploads/2022/04/hawk-640-25.jpg"
+ },
+ "A2815": {
+  "file": "assets/c8ea9ea8dbe31adb.webp",
+  "width": 600,
+  "height": 400,
+  "alt": "Mini Thermal Scope Line",
+  "source": "https://irarm.com/wp-content/uploads/2023/02/hunting-deer-in-forest-at-night-using-thermal-scope.webp"
+ },
+ "A2816": {
+  "file": "assets/976c7e5eb4039d28.jpg",
+  "width": 480,
+  "height": 180,
+  "alt": "Hawk Thermal Scope Line",
+  "source": "https://irarm.com/wp-content/uploads/elementor/thumbs/dagger_category-rt9bvgqdwdp99wk7v8fv6yk952gl0p4p4knxrezkzs.jpg"
+ },
+ "A2817": {
+  "file": "assets/9b6a943ff33f3cb1.webp",
+  "width": 480,
+  "height": 180,
+  "alt": "Mini Thermal Scope Line",
+  "source": "https://irarm.com/wp-content/uploads/elementor/thumbs/hunting-deer-in-forest-at-night-using-thermal-scope-rt9bvho837qjliiupquhrgbpqgby8e8fgpbf8oy6tk.webp"
+ },
+ "A2818": {
+  "file": "assets/014a3fc05d95ac03.jpg",
+  "width": 1920,
+  "height": 400,
+  "alt": "Night Vision Scope Line",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/night_vivion_category.jpg"
+ },
+ "A2819": {
+  "file": "assets/502aeaa709b44488.jpg",
+  "width": 1920,
+  "height": 400,
+  "alt": "Hawk Thermal Scope Line",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/dagger_category.jpg"
+ },
+ "A2820": {
+  "file": "assets/32dd1dabc3075669.pdf",
+  "width": null,
+  "height": null,
+  "alt": "Download Specification",
+  "source": "https://irarm.com/wp-content/uploads/2026/06/irARM-T-Clip-640-35-Flyer-LT.pdf"
+ },
+ "A2821": {
+  "file": "assets/b672779d534276c8.webp",
+  "width": 750,
+  "height": 200,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/02/Screenshot_2021-09-13_at_18.12.03_750x-1.webp"
+ },
+ "A2822": {
+  "file": "assets/1a701ade30d09aba.jpg",
+  "width": 1200,
+  "height": 628,
+  "alt": "Dirty Thermal Scope Lens put on a tree in the forest after use facebook banner",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/guide-to-How-to-Clean-a-Thermal-Scope-Lens-FB.jpg"
+ },
+ "A2823": {
+  "file": "assets/950e41fc9b910dae.jpg",
+  "width": 600,
+  "height": 450,
+  "alt": "Components and OEM",
+  "source": "https://irarm.com/wp-content/uploads/2021/01/pr_category_new.jpg"
+ },
+ "A2824": {
+  "file": "assets/e98b3beabfbd2f53.webp",
+  "width": 700,
+  "height": 350,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/02/5c6f14a72628981ac90e5085.webp"
+ },
+ "A2825": {
+  "file": "assets/0eeecba6a4f72691.webp",
+  "width": 768,
+  "height": 576,
+  "alt": "03",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/03.webp"
+ },
+ "A2826": {
+  "file": "assets/f83795e59a095309.webp",
+  "width": 600,
+  "height": 350,
+  "alt": "320 50 Hawk Thermal Scope",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/320-50-hawk-thermal-scope.webp"
+ },
+ "A2827": {
+  "file": "assets/79ada454332e7641.webp",
+  "width": 800,
+  "height": 600,
+  "alt": "thermal core wood background",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/thermal-core-wood4-1.webp"
+ },
+ "A2828": {
+  "file": "assets/d1bf357e6c9b0041.webp",
+  "width": 600,
+  "height": 400,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/02/Night-Vision-vs-Thermal-Optics-1630x750-848x424-1.webp"
+ },
+ "A2829": {
+  "file": "assets/4fb9c1f4541a58b1.webp",
+  "width": 600,
+  "height": 400,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/02/facilities-management-thermal-imaging.webp"
+ },
+ "A2830": {
+  "file": "assets/81c17a07b9d966cc.webp",
+  "width": 480,
+  "height": 600,
+  "alt": "sniper-scope-targeting",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/sniper-scope-targeting-1.webp"
+ },
+ "A2831": {
+  "file": "assets/2b9d1004f5199ba5.webp",
+  "width": 1200,
+  "height": 630,
+  "alt": "Irarm Featured Stand Hemus 2026",
+  "source": "https://irarm.com/wp-content/uploads/2026/06/irarm-featured-stand-hemus-2026.webp"
+ },
+ "A2832": {
+  "file": "assets/17c17fe98544f6f4.webp",
+  "width": 1200,
+  "height": 630,
+  "alt": "A compact 1280 PRO thermal core unit projecting holographic data representing AI target classification.",
+  "source": "https://irarm.com/wp-content/uploads/2026/03/The-Evolution-of-Compact-Thermal-Cores-and-AI%E2%80%91Enhanced-Multi%E2%80%91Spectrum-Vision-for-Tactical-Dominance.webp"
+ },
+ "A2833": {
+  "file": "assets/7314efb1e3b40dbc.webp",
+  "width": 1200,
+  "height": 600,
+  "alt": "Thermal image from driver`s point of view inside a car.",
+  "source": "https://irarm.com/wp-content/uploads/2025/03/Thermal-Imaging-for-Vehicle-Safety.webp"
+ },
+ "A2834": {
+  "file": "assets/99d4fe5291ef693c.webp",
+  "width": 1200,
+  "height": 600,
+  "alt": "Banner of hog visible in thermal vision and military mans visible via thermal vision cameras",
+  "source": "https://irarm.com/wp-content/uploads/2024/10/banner-which-is-better-thermal-scope-or-night-vision.webp"
+ },
+ "A2835": {
+  "file": "assets/11d87dd0b0a436bb.webp",
+  "width": 1200,
+  "height": 630,
+  "alt": "How Do You Hunt Hogs - A wild hog Standing In The Bushes",
+  "source": "https://irarm.com/wp-content/uploads/2024/07/How-do-you-hunt-hogs-a-hod-standing-in-the-bushes.webp"
+ },
+ "A2836": {
+  "file": "assets/695bd3b6a4811585.webp",
+  "width": 1200,
+  "height": 630,
+  "alt": "Hogs Hunting 4 Thermal Views",
+  "source": "https://irarm.com/wp-content/uploads/2024/06/hogs-hunting-4-thermal-views.webp"
+ },
+ "A2837": {
+  "file": "assets/7bbc7b2715e53186.webp",
+  "width": 1200,
+  "height": 600,
+  "alt": "Thermal image of a deer.",
+  "source": "https://irarm.com/wp-content/uploads/2024/03/What-should-I-look-for-in-a-thermal-scope.webp"
+ },
+ "A2838": {
+  "file": "assets/cd401cc95ec7db0e.webp",
+  "width": 1200,
+  "height": 600,
+  "alt": "A sniper rifle with thermal scope in the filed.",
+  "source": "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope.webp"
+ },
+ "A2839": {
+  "file": "assets/0a6e5902cb208125.webp",
+  "width": 1200,
+  "height": 628,
+  "alt": "Dirty Thermal Scope Lens Hawk put on a tree in the forest after use",
+  "source": "https://irarm.com/wp-content/uploads/2023/10/guide-to-How-to-Clean-a-Thermal-Scope-Lens.webp"
+ },
+ "A2840": {
+  "file": "assets/aec5953a517ba993.webp",
+  "width": 1200,
+  "height": 628,
+  "alt": "a drone flying on the field with thermal camera below it capturing everything",
+  "source": "https://irarm.com/wp-content/uploads/2023/09/thermal-cameras-in-drones-copy.webp"
+ },
+ "A2841": {
+  "file": "assets/99d9d6c8a40a87e8.jpg",
+  "width": 1200,
+  "height": 628,
+  "alt": "a wolf captured by a thermal camera and the h1 heading of this article on top of it",
+  "source": "https://irarm.com/wp-content/uploads/2023/07/World-of-Thermal-Optics-Banner.jpg"
+ },
+ "A2842": {
+  "file": "assets/7f51def3de6ccba2.webp",
+  "width": 1200,
+  "height": 600,
+  "alt": "Picture from thermal vision on right and picture of night vision on left",
+  "source": "https://irarm.com/wp-content/uploads/2023/05/Night-Vision-vs-Thermal-Imaging-in-Rain.webp"
+ },
+ "A2843": {
+  "file": "assets/bc994784ece55eac.jpg",
+  "width": 1429,
+  "height": 943,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/03/izlojenie1.jpg"
+ },
+ "A2844": {
+  "file": "assets/92661ea915c5b83f.jpg",
+  "width": 512,
+  "height": 341,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2021/01/irARM_ThruVision_320.jpg"
+ },
+ "A2845": {
+  "file": "assets/812ed8b6c5d0a08a.webp",
+  "width": 1200,
+  "height": 600,
+  "alt": "Hunter looking through a thermal scope.",
+  "source": "https://irarm.com/wp-content/uploads/2025/02/What-is-the-Lifespan-of-a-Thermal-Scope.webp"
+ },
+ "A2846": {
+  "file": "assets/71faff53ff94c741.jpg",
+  "width": 1671,
+  "height": 941,
+  "alt": "Ir Arm",
+  "source": "https://irarm.com/wp-content/uploads/2026/10/Ir-arm.jpg"
+ },
+ "A2847": {
+  "file": "assets/65b334439ad10dca.jpg",
+  "width": 1000,
+  "height": 600,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/03/air-rifle-scope-e1678364389471.jpg"
+ },
+ "A2848": {
+  "file": "assets/8bc3c3c081b714e4.jpg",
+  "width": 1400,
+  "height": 664,
+  "alt": null,
+  "source": "https://irarm.com/wp-content/uploads/2023/03/landing-page-2023-3-2-1400x664-1.jpg"
+ },
+ "A2849": {
+  "file": "assets/7654e41f0330c67f.jpg",
+  "width": 965,
+  "height": 2560,
+  "alt": "irarm-desighn-mobile-2023-3-2-scaled",
+  "source": "https://irarm.com/wp-content/uploads/2023/03/irarm-desighn-mobile-2023-3-2-scaled-1.jpg"
+ }
+}

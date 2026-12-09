@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.ssr/
+.dev-www/
+.preview-uploads/
+.env
+public/private/config.php
+public/private/logs/*
+!public/private/logs/.gitkeep
+qa/
+test-results/
+playwright-report/
+*.tsbuildinfo

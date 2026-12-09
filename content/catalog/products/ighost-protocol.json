@@ -1,0 +1,84 @@
+{
+  "slug": "ighost-protocol",
+  "category": "components-oem",
+  "family": "",
+  "status": "published",
+  "name": "iGhost Protocol",
+  "sku": "1120-1",
+  "summary": "The ultimate privacy vault",
+  "seo_title": "iGhost Protocol | Ultimate Digital Privacy by irARM™",
+  "description_md": "## The ultimate privacy vault\n\nAre you concerned that your IP is a target?\n\nAre you afraid that the Agency is spying on you?\n\nDo you want to become invisible?",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Dimensions",
+          "20 × 60 × 20 cm"
+        ],
+        [
+          "Control Channels",
+          "4xUSB"
+        ],
+        [
+          "Peripheral Channels",
+          "SDIO"
+        ],
+        [
+          "Video Channels",
+          "Microphone"
+        ],
+        [
+          "Input Voltage",
+          "5 VDC"
+        ],
+        [
+          "Operating Temp. Range",
+          "0°C to +55°C"
+        ],
+        [
+          "Storage Temp. Range",
+          "-10°C to 85°C"
+        ]
+      ]
+    },
+    {
+      "title": "Options",
+      "rows": [
+        [
+          "Function 1",
+          "Access point"
+        ],
+        [
+          "Function 2",
+          "Client"
+        ]
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": null,
+  "lens_mm": null,
+  "fov_h": null,
+  "fov_v": null,
+  "optical_mag": null,
+  "weight_g": 1000,
+  "size_text": null,
+  "schematic_model": null,
+  "schematic_variant": null,
+  "schematic_labels": {},
+  "video_url": null,
+  "sort_order": 230,
+  "images": [
+    "A2745"
+  ],
+  "documents": [],
+  "related": [
+    "lrf-1000",
+    "lrf-1800"
+  ]
+}

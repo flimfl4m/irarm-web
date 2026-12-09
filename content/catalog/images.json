@@ -1,0 +1,1311 @@
+{
+ "A2732": {
+  "path_base": "/assets/catalog/hawk-640-25/hawk-640-25-1.aa620929",
+  "ext": "webp",
+  "widths": [
+   480,
+   790
+  ],
+  "width": 790,
+  "height": 418,
+  "alt": "Hawk with the 25 mm lens, cap on its cord",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2813": {
+  "path_base": "/assets/catalog/hawk-640-25/hawk-640-25-2.f50eff79",
+  "ext": "webp",
+  "widths": [
+   480,
+   862
+  ],
+  "width": 862,
+  "height": 355,
+  "alt": "Hawk with the 25 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2814": {
+  "path_base": "/assets/catalog/hawk-640-25/hawk-640-25-3.52c2bba8",
+  "ext": "webp",
+  "widths": [
+   237
+  ],
+  "width": 237,
+  "height": 540,
+  "alt": "Hawk with the 25 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2787": {
+  "path_base": "/assets/catalog/hawk-640-25/capture-rainbow-2787.6b13a20b",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2788": {
+  "path_base": "/assets/catalog/hawk-640-25/capture-black-hot-2788.35fc4cf5",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the black hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2790": {
+  "path_base": "/assets/catalog/hawk-640-25/capture-rainbow-2790.b99aab94",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2791": {
+  "path_base": "/assets/catalog/hawk-640-25/capture-target-2791.b7d624e3",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the target palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2793": {
+  "path_base": "/assets/catalog/hawk-640-25/capture-sepia-2793.247c6db5",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2795": {
+  "path_base": "/assets/catalog/hawk-640-25/capture-white-hot-2795.45e96d79",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the white hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2729": {
+  "path_base": "/assets/catalog/hawk-640-35/hawk-640-35-1.ceb26d5e",
+  "ext": "webp",
+  "widths": [
+   480,
+   697
+  ],
+  "width": 697,
+  "height": 552,
+  "alt": "Hawk with the 35 mm lens",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2728": {
+  "path_base": "/assets/catalog/hawk-640-35/hawk-640-35-2.539924fa",
+  "ext": "webp",
+  "widths": [
+   237
+  ],
+  "width": 237,
+  "height": 540,
+  "alt": "Hawk with the 35 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2730": {
+  "path_base": "/assets/catalog/hawk-640-35/hawk-640-35-3.51b0947a",
+  "ext": "webp",
+  "widths": [
+   480,
+   864
+  ],
+  "width": 864,
+  "height": 448,
+  "alt": "Hawk with the 35 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2719": {
+  "path_base": "/assets/catalog/hawk-640-35/capture-black-hot-2719.93634874",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the black hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2720": {
+  "path_base": "/assets/catalog/hawk-640-35/capture-rainbow-2720.adee4a15",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2721": {
+  "path_base": "/assets/catalog/hawk-640-35/capture-rainbow-2721.0c9a48b6",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2722": {
+  "path_base": "/assets/catalog/hawk-640-35/capture-target-2722.bf471f05",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the target palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2723": {
+  "path_base": "/assets/catalog/hawk-640-35/capture-white-hot-2723.c3f6e9a8",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the white hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2716": {
+  "path_base": "/assets/catalog/hawk-640-50/hawk-640-50-1.e53a788d",
+  "ext": "webp",
+  "widths": [
+   480,
+   863
+  ],
+  "width": 863,
+  "height": 448,
+  "alt": "Hawk with the 50 mm lens, lens cap beside it",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2731": {
+  "path_base": "/assets/catalog/hawk-640-50/hawk-640-50-2.be0f400b",
+  "ext": "webp",
+  "widths": [
+   207
+  ],
+  "width": 207,
+  "height": 537,
+  "alt": "Hawk with the 50 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2733": {
+  "path_base": "/assets/catalog/hawk-640-50/hawk-640-50-3.142d7cb5",
+  "ext": "webp",
+  "widths": [
+   480,
+   862
+  ],
+  "width": 862,
+  "height": 372,
+  "alt": "Hawk with the 50 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2724": {
+  "path_base": "/assets/catalog/hawk-640-50/hawk-640-50-4.92030333",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk with the 50 mm lens on a mossy stump, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2725": {
+  "path_base": "/assets/catalog/hawk-640-50/hawk-640-50-5.1fdb6da6",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk with the 50 mm lens on a mossy stump, seen from the side",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2726": {
+  "path_base": "/assets/catalog/hawk-640-50/hawk-640-50-6.867d6b4a",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk mounted on a rifle in a forest, eyecup towards the camera",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2734": {
+  "path_base": "/assets/catalog/hawk-640-50/capture-rainbow-2734.3a854447",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2736": {
+  "path_base": "/assets/catalog/hawk-640-50/capture-target-2736.517c63dc",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the target palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2738": {
+  "path_base": "/assets/catalog/hawk-640-50/capture-sepia-2738.99059b17",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2739": {
+  "path_base": "/assets/catalog/hawk-640-50/capture-sepia-2739.203f54ca",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2740": {
+  "path_base": "/assets/catalog/hawk-640-50/capture-white-hot-2740.a47b1daa",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the white hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2741": {
+  "path_base": "/assets/catalog/hawk-640-50/capture-white-hot-2741.97d44b71",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the white hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2727": {
+  "path_base": "/assets/catalog/hawk-640-75/hawk-640-75-1.6b4071bf",
+  "ext": "webp",
+  "widths": [
+   480,
+   863
+  ],
+  "width": 863,
+  "height": 556,
+  "alt": "Hawk with the 75 mm lens and its wide hood, cap hanging open",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2777": {
+  "path_base": "/assets/catalog/hawk-640-75/hawk-640-75-2.0c957f32",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk with the 75 mm lens on a mossy stump, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2774": {
+  "path_base": "/assets/catalog/hawk-640-75/hawk-640-75-3.3c64bce7",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk with the 75 mm lens on a stump, seen from above",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2775": {
+  "path_base": "/assets/catalog/hawk-640-75/hawk-640-75-4.a8db6862",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk with the 75 mm lens on a stump, the forest reflected in the lens",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2776": {
+  "path_base": "/assets/catalog/hawk-640-75/hawk-640-75-5.24bb41ec",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "Hawk with the 75 mm lens on a stump, side view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2773": {
+  "path_base": "/assets/catalog/hawk-640-75/hawk-640-75-6.6a864aae",
+  "ext": "webp",
+  "widths": [
+   209
+  ],
+  "width": 209,
+  "height": 506,
+  "alt": "Hawk with the 75 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2778": {
+  "path_base": "/assets/catalog/hawk-640-75/capture-sepia-2778.1f23c3e8",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2779": {
+  "path_base": "/assets/catalog/hawk-640-75/capture-white-hot-2779.a6cdc5a5",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the white hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2780": {
+  "path_base": "/assets/catalog/hawk-640-75/capture-black-hot-2780.0e9f8d37",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the black hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2781": {
+  "path_base": "/assets/catalog/hawk-640-75/capture-rainbow-2781.60565de1",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2782": {
+  "path_base": "/assets/catalog/hawk-640-75/capture-rainbow-2782.b1907fa4",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2783": {
+  "path_base": "/assets/catalog/hawk-640-75/capture-rainbow-2783.4b26b7fe",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2771": {
+  "path_base": "/assets/catalog/hawk-320-25/hawk-320-25-2.b246dbfe",
+  "ext": "webp",
+  "widths": [
+   430
+  ],
+  "width": 430,
+  "height": 185,
+  "alt": "Hawk with the 25 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2772": {
+  "path_base": "/assets/catalog/hawk-320-25/hawk-320-25-3.669fc2e4",
+  "ext": "webp",
+  "widths": [
+   224
+  ],
+  "width": 224,
+  "height": 509,
+  "alt": "Hawk with the 25 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2735": {
+  "path_base": "/assets/catalog/hawk-320-25/capture-rainbow-2735.012916e8",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2737": {
+  "path_base": "/assets/catalog/hawk-320-25/capture-target-2737.eae2f44b",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the target palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2784": {
+  "path_base": "/assets/catalog/hawk-320-35/hawk-320-35-2.fc5765d9",
+  "ext": "webp",
+  "widths": [
+   237
+  ],
+  "width": 237,
+  "height": 540,
+  "alt": "Hawk with the 35 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2785": {
+  "path_base": "/assets/catalog/hawk-320-35/hawk-320-35-3.d899bdc5",
+  "ext": "webp",
+  "widths": [
+   480,
+   810
+  ],
+  "width": 810,
+  "height": 419,
+  "alt": "Hawk with the 35 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2786": {
+  "path_base": "/assets/catalog/hawk-320-35/capture-white-hot-2786.d1c34db4",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the white hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2789": {
+  "path_base": "/assets/catalog/hawk-320-35/capture-rainbow-2789.d11d81e9",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2792": {
+  "path_base": "/assets/catalog/hawk-320-35/capture-target-2792.d7449f7e",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the target palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2794": {
+  "path_base": "/assets/catalog/hawk-320-35/capture-sepia-2794.93c1e23d",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2717": {
+  "path_base": "/assets/catalog/hawk-320-50/hawk-320-50-2.d95feeb5",
+  "ext": "webp",
+  "widths": [
+   194
+  ],
+  "width": 194,
+  "height": 501,
+  "alt": "Hawk with the 50 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2718": {
+  "path_base": "/assets/catalog/hawk-320-50/hawk-320-50-3.964a378f",
+  "ext": "webp",
+  "widths": [
+   480,
+   862
+  ],
+  "width": 862,
+  "height": 372,
+  "alt": "Hawk with the 50 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2796": {
+  "path_base": "/assets/catalog/hawk-320-75/hawk-320-75-2.3a652fed",
+  "ext": "webp",
+  "widths": [
+   223
+  ],
+  "width": 223,
+  "height": 538,
+  "alt": "Hawk with the 75 mm lens, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2797": {
+  "path_base": "/assets/catalog/hawk-320-75/hawk-320-75-3.61d2f986",
+  "ext": "webp",
+  "widths": [
+   480,
+   741
+  ],
+  "width": 741,
+  "height": 435,
+  "alt": "Hawk with the 75 mm lens, from the eyecup side",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2798": {
+  "path_base": "/assets/catalog/hawk-320-75/capture-black-hot-2798.93c51faf",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the black hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2799": {
+  "path_base": "/assets/catalog/hawk-320-75/capture-rainbow-2799.f4ea0129",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the rainbow palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2801": {
+  "path_base": "/assets/catalog/hawk-320-75/capture-target-2801.73b8ed52",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the target palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2802": {
+  "path_base": "/assets/catalog/hawk-320-75/capture-sepia-2802.1f5cea7e",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2803": {
+  "path_base": "/assets/catalog/hawk-320-75/capture-sepia-2803.ea03c2c6",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the sepia palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2804": {
+  "path_base": "/assets/catalog/hawk-320-75/capture-black-hot-2804.08bfc874",
+  "ext": "webp",
+  "widths": [
+   320,
+   640
+  ],
+  "width": 640,
+  "height": 480,
+  "alt": "Screen capture in the black hot palette",
+  "caption": "Captured through the scope",
+  "surface": "dark"
+ },
+ "A2713": {
+  "path_base": "/assets/catalog/640-mini/640-mini-1.414d4160",
+  "ext": "webp",
+  "widths": [
+   480,
+   955
+  ],
+  "width": 955,
+  "height": 635,
+  "alt": "640 Mini monocular, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2744": {
+  "path_base": "/assets/catalog/640-mini/640-mini-2.71e0ee0d",
+  "ext": "webp",
+  "widths": [
+   480,
+   848
+  ],
+  "width": 848,
+  "height": 660,
+  "alt": "640 Mini monocular, back view with its gold contacts",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2746": {
+  "path_base": "/assets/catalog/640-mini/640-mini-3.fbc586b1",
+  "ext": "webp",
+  "widths": [
+   480,
+   971
+  ],
+  "width": 971,
+  "height": 804,
+  "alt": "640 Mini on its mount, left side",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2747": {
+  "path_base": "/assets/catalog/640-mini/640-mini-4.879c4b1d",
+  "ext": "webp",
+  "widths": [
+   480,
+   980
+  ],
+  "width": 980,
+  "height": 824,
+  "alt": "640 Mini on its mount, right side",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2748": {
+  "path_base": "/assets/catalog/640-mini/640-mini-5.618fe081",
+  "ext": "webp",
+  "widths": [
+   480,
+   991
+  ],
+  "width": 991,
+  "height": 953,
+  "alt": "640 Mini on its mount, from the front left",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2749": {
+  "path_base": "/assets/catalog/640-mini/640-mini-6.39b843e6",
+  "ext": "webp",
+  "widths": [
+   482
+  ],
+  "width": 482,
+  "height": 940,
+  "alt": "640 Mini monocular from above, buttons on the left",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2750": {
+  "path_base": "/assets/catalog/640-mini/640-mini-7.b5edd3a1",
+  "ext": "webp",
+  "widths": [
+   482
+  ],
+  "width": 482,
+  "height": 934,
+  "alt": "640 Mini monocular from above",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2751": {
+  "path_base": "/assets/catalog/640-mini/640-mini-8.f6bc1386",
+  "ext": "webp",
+  "widths": [
+   442
+  ],
+  "width": 442,
+  "height": 1076,
+  "alt": "640 Mini on its mount, top view towards the eyecup",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2752": {
+  "path_base": "/assets/catalog/640-mini/640-mini-9.7829fb8f",
+  "ext": "webp",
+  "widths": [
+   452
+  ],
+  "width": 452,
+  "height": 1079,
+  "alt": "640 Mini on its mount, top view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2753": {
+  "path_base": "/assets/catalog/640-mini/640-mini-10.7dda93a7",
+  "ext": "webp",
+  "widths": [
+   480,
+   1056
+  ],
+  "width": 1056,
+  "height": 944,
+  "alt": "640 Mini on a helmet mount, right side",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2754": {
+  "path_base": "/assets/catalog/640-mini/640-mini-11.b7d21a56",
+  "ext": "webp",
+  "widths": [
+   480,
+   1062
+  ],
+  "width": 1062,
+  "height": 928,
+  "alt": "640 Mini on a helmet mount, left side",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2755": {
+  "path_base": "/assets/catalog/640-mini/640-mini-12.dbdb3f7f",
+  "ext": "webp",
+  "widths": [
+   480,
+   860
+  ],
+  "width": 860,
+  "height": 1060,
+  "alt": "640 Mini on a helmet mount, three-quarter view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2756": {
+  "path_base": "/assets/catalog/640-mini/640-mini-13.7ca56684",
+  "ext": "webp",
+  "widths": [
+   480,
+   631
+  ],
+  "width": 631,
+  "height": 1080,
+  "alt": "640 Mini on a helmet mount, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2757": {
+  "path_base": "/assets/catalog/640-mini/640-mini-14.cdf6ca25",
+  "ext": "webp",
+  "widths": [
+   480,
+   1054
+  ],
+  "width": 1054,
+  "height": 921,
+  "alt": "640 Mini on a helmet mount, worn over one eye",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2758": {
+  "path_base": "/assets/catalog/640-mini/640-mini-15.2afc7c34",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "640 Mini on a helmet, resting on a stump in a forest",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2742": {
+  "path_base": "/assets/catalog/320-mini/320-mini-1.3539f7d9",
+  "ext": "webp",
+  "widths": [
+   480,
+   939
+  ],
+  "width": 939,
+  "height": 647,
+  "alt": "320 Mini monocular with its cap open, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2761": {
+  "path_base": "/assets/catalog/320-mini/320-mini-2.60ec0e06",
+  "ext": "webp",
+  "widths": [
+   480,
+   872
+  ],
+  "width": 872,
+  "height": 631,
+  "alt": "320 Mini monocular tilted, cap open",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2762": {
+  "path_base": "/assets/catalog/320-mini/320-mini-3.1c5f67af",
+  "ext": "webp",
+  "widths": [
+   480,
+   739
+  ],
+  "width": 739,
+  "height": 716,
+  "alt": "320 Mini monocular, back view with its gold contacts",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2763": {
+  "path_base": "/assets/catalog/320-mini/320-mini-4.8f4c2cf3",
+  "ext": "webp",
+  "widths": [
+   480,
+   536
+  ],
+  "width": 536,
+  "height": 861,
+  "alt": "320 Mini monocular, top view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2764": {
+  "path_base": "/assets/catalog/320-mini/320-mini-5.720968a1",
+  "ext": "webp",
+  "widths": [
+   515
+  ],
+  "width": 515,
+  "height": 673,
+  "alt": "320 Mini monocular, seen from the front and above",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2765": {
+  "path_base": "/assets/catalog/320-mini/320-mini-6.9831366f",
+  "ext": "webp",
+  "widths": [
+   480,
+   853
+  ],
+  "width": 853,
+  "height": 544,
+  "alt": "320 Mini monocular, side view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2766": {
+  "path_base": "/assets/catalog/320-mini/320-mini-7.255b233c",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "A Mini on a fallen tree in a forest, eyepiece towards the camera",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2767": {
+  "path_base": "/assets/catalog/320-mini/320-mini-8.efffa66d",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "A Mini on a fallen tree in a forest, seen from above",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2759": {
+  "path_base": "/assets/catalog/pvst-640-25/pvst-640-25-5.6b32c200",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "A woman in a forest looking through a helmet-mounted Mini",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2760": {
+  "path_base": "/assets/catalog/pvst-640-25/pvst-640-25-6.446b040b",
+  "ext": "webp",
+  "widths": [
+   480,
+   800
+  ],
+  "width": 800,
+  "height": 800,
+  "alt": "A woman in a forest adjusting a helmet-mounted Mini",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2714": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-1.6588f01e",
+  "ext": "webp",
+  "widths": [
+   480,
+   732
+  ],
+  "width": 732,
+  "height": 542,
+  "alt": "Mini clip-on, side view on its mount",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2805": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-2.be10ce37",
+  "ext": "webp",
+  "widths": [
+   427
+  ],
+  "width": 427,
+  "height": 586,
+  "alt": "Mini clip-on, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2806": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-3.d8749a90",
+  "ext": "webp",
+  "widths": [
+   466
+  ],
+  "width": 466,
+  "height": 862,
+  "alt": "Mini clip-on, top view towards the eyepiece",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2807": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-4.46ba56bb",
+  "ext": "webp",
+  "widths": [
+   480,
+   616
+  ],
+  "width": 616,
+  "height": 604,
+  "alt": "Mini clip-on with its rubber eyepiece tube",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2808": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-5.5868c22d",
+  "ext": "webp",
+  "widths": [
+   493
+  ],
+  "width": 493,
+  "height": 721,
+  "alt": "Mini clip-on, front view from above",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2809": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-6.8da17a7d",
+  "ext": "webp",
+  "widths": [
+   480,
+   956
+  ],
+  "width": 956,
+  "height": 1030,
+  "alt": "Mini clip-on in front of a day scope, close view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2810": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-7.b2be964c",
+  "ext": "webp",
+  "widths": [
+   480,
+   681
+  ],
+  "width": 681,
+  "height": 919,
+  "alt": "Mini clip-on in front of a day scope, front view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2811": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-8.d1748f05",
+  "ext": "webp",
+  "widths": [
+   480,
+   938
+  ],
+  "width": 938,
+  "height": 816,
+  "alt": "Mini clip-on in front of a day scope, side view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2812": {
+  "path_base": "/assets/catalog/mini-320-09-clip-on/mini-320-09-clip-on-9.d1ee72b3",
+  "ext": "webp",
+  "widths": [
+   480,
+   786
+  ],
+  "width": 786,
+  "height": 1028,
+  "alt": "Mini clip-on in front of a day scope, full view",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2715": {
+  "path_base": "/assets/catalog/t-clip-640-35/t-clip-640-35-1.63230698",
+  "ext": "webp",
+  "widths": [
+   480,
+   610
+  ],
+  "width": 610,
+  "height": 746,
+  "alt": "T-Clip 640-35 above, T-Clip 320-35 below",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2712": {
+  "path_base": "/assets/catalog/pvsf-640-19/pvsf-640-19-1.cff7f8b4",
+  "ext": "webp",
+  "widths": [
+   480,
+   915
+  ],
+  "width": 915,
+  "height": 880,
+  "alt": "PVSF fusion scope with two front lenses, cap open",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2768": {
+  "path_base": "/assets/catalog/irarm-pvs-14/irarm-pvs-14-1.454b4e90",
+  "ext": "webp",
+  "widths": [
+   480,
+   713
+  ],
+  "width": 713,
+  "height": 612,
+  "alt": "PVS-14 night vision monocular, front view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2769": {
+  "path_base": "/assets/catalog/irarm-pvs-14/irarm-pvs-14-2.71bb6ac9",
+  "ext": "webp",
+  "widths": [
+   480,
+   816
+  ],
+  "width": 816,
+  "height": 752,
+  "alt": "PVS-14 night vision monocular, battery cap and gain knob",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2770": {
+  "path_base": "/assets/catalog/irarm-pvs-14/irarm-pvs-14-3.d1b7902f",
+  "ext": "webp",
+  "widths": [
+   366
+  ],
+  "width": 366,
+  "height": 827,
+  "alt": "PVS-14 night vision monocular, top view",
+  "caption": "",
+  "surface": "paper"
+ },
+ "A2743": {
+  "path_base": "/assets/catalog/lrf-1800/lrf-1800-1.f19e14a1",
+  "ext": "webp",
+  "widths": [
+   480,
+   944
+  ],
+  "width": 944,
+  "height": 666,
+  "alt": "LRF laser rangefinder on its quick-detach mount",
+  "caption": "",
+  "surface": "dark"
+ },
+ "A2745": {
+  "path_base": "/assets/catalog/ighost-protocol/ighost-protocol-1.c1fff4d3",
+  "ext": "webp",
+  "widths": [
+   480,
+   960,
+   1159
+  ],
+  "width": 1159,
+  "height": 813,
+  "alt": "iGhost Protocol box with USB and network ports",
+  "caption": "",
+  "surface": "dark"
+ }
+}

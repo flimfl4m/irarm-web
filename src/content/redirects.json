@@ -1,0 +1,14 @@
+{
+  "stubs": {
+    "/shop/": "/products/", "/cart/": "/products/", "/checkout/": "/products/",
+    "/home/": "/", "/landing-page/": "/",
+    "/product-category/hawk-thermal-scope-line/": "/hawk-thermal-scope-line/",
+    "/product-category/mini-thermal-scope/": "/mini-thermal-scope/",
+    "/product-category/night-vision-scope/": "/night-vision-scope/",
+    "/product-category/components-oem/": "/components-oem/",
+    "/product-tag/hawk-640/": "/hawk-thermal-scope-line/#hawk-640", "/product-tag/hawk-320/": "/hawk-thermal-scope-line/#hawk-320",
+    "/validator/": "/support/", "/hawk-320-640-series/": "/support/#manuals", "/mini-320-640-series/": "/support/#manuals",
+    "/irarm-thruvision-1280/": "/components-oem/", "/my-account/": "/contact/",
+    "/blog/": "/latest-news/", "/category/blog/": "/latest-news/", "/category/latest-news/": "/latest-news/", "/category/frontpage/": "/latest-news/"
+  }
+}

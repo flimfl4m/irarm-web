@@ -1,0 +1,166 @@
+{
+  "slug": "hawk-320-50",
+  "category": "hawk-thermal-scope-line",
+  "family": "Hawk 320",
+  "status": "published",
+  "name": "Hawk 320-50",
+  "sku": null,
+  "summary": "Unleash your vision with irARM Hawk 320-50 Thermal Scope. Long-range precision, advanced optics, and wireless connectivity.",
+  "seo_title": "Hawk 320-50 Thermal Scope by irARM™ | See Beyond Limits",
+  "description_md": "The irARM Hawk 320-50 Thermal Scope is the perfect solution for those who need long-range visibility in their thermal scope. With its advanced technology, you can detect targets from afar with ease. Its detector type is 320 × 240 12 µm, and it has an Eye Relief of 25mm. Its FoV is 4.4° (H) × 3.3° (V), making it an excellent choice for long-range shooting.\n\nThe package includes a monocular, CR123A Battery, Cloth, and Case, making it easy to transport and store. The scope’s size is 197 × 71 × 87 mm (7.7 × 2.8 × 3.4 in), and it weighs 837 grams.\n\nThe irARM Hawk 320-50 Thermal Scope also features advanced optics technology, such as its 50 mm lens system with an F/1.00 aperture, allowing for clear and bright images. Its optical magnification is 4.2x, with 1× – 4× continuous digital zoom. The scope has digital enhancement image processing and a diopter adjustment of -5 to +5 dpt.\n\nThe scope’s connectivity options include Bluetooth 4.3 and Wi-Fi wireless connectivity, USB accessories such as a rangefinder or external battery, and a Quad-VGA (1280 × 960) FLCOS display with active on-screen graphics and a refresh rate of 60 Hz.\n\nOther features of the irARM Hawk 320-50 Thermal Scope include battery charging, USB video stream, Wi-Fi video stream, graphic shot counter, graphic compass, on-screen controls, and an Android and iOS app.\n\nOverall, the irARM Hawk 320-50 Thermal Scope is an excellent choice for those who need long-range thermal vision. It is easy to use, portable, and packed with advanced features, making it an ideal choice for hunters, law enforcement personnel, and outdoor enthusiasts.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "320 × 240 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "4.4° (H) × 3.3° (V)"
+        ],
+        [
+          "Eye Relief",
+          "25 mm"
+        ],
+        [
+          "Memory",
+          "4 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "197 × 71 × 87 mm (7.7 × 2.8 × 3.4 in)"
+        ],
+        [
+          "Weight",
+          "837 grams"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "50 mm; F/1.00"
+        ],
+        [
+          "Optical Mag",
+          "4.2x"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 4× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancement"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "27 mK"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 4h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A 3V Lithium battery"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960) FLCOS"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "Rangefinder / External battery"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "Battery charging",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Android and iOS App"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "320",
+  "lens_mm": 50,
+  "fov_h": 4.4,
+  "fov_v": 3.3,
+  "optical_mag": 4.2,
+  "weight_g": 837,
+  "size_text": "197 × 71 × 87 mm",
+  "schematic_model": "hawk",
+  "schematic_variant": "50",
+  "schematic_labels": {
+    "objective": "50 mm lens system · F/1.00",
+    "detector": "320 × 240 · 12 µm · NETD 27 mK",
+    "processing": "Digital Enhancement · 60 Hz refresh rate",
+    "connectivity": "Bluetooth 4.3, Wi-Fi · USB video stream · 4 hours of video",
+    "display": "Quad-VGA (1280 × 960) FLCOS · active on-screen graphics",
+    "eyepiece": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A 3V Lithium batteries · up to 4h at 20°C",
+    "housing": "197 × 71 × 87 mm · 837 grams · On screen controls"
+  },
+  "video_url": null,
+  "sort_order": 70,
+  "images": [
+    "A2716",
+    "A2717",
+    "A2718",
+    "A2724",
+    "A2725",
+    "A2726",
+    "A2719",
+    "A2720",
+    "A2721",
+    "A2722",
+    "A2723"
+  ],
+  "documents": [],
+  "related": [
+    "hawk-640-35",
+    "hawk-320-35",
+    "hawk-640-75",
+    "hawk-640-50"
+  ]
+}

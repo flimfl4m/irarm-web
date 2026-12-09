@@ -1,0 +1,167 @@
+{
+  "slug": "hawk-640-75",
+  "category": "hawk-thermal-scope-line",
+  "family": "Hawk 640",
+  "status": "published",
+  "name": "Hawk 640-75",
+  "sku": null,
+  "summary": "Experience the pinnacle of thermal imaging with irARM Hawk 640-75 Thermal Scope. Enhance your vision, conquer any terrain.",
+  "seo_title": "irARM Hawk 640-75 Thermal Scope | Pinnacle of Imaging",
+  "description_md": "The irARM Hawk 640-75 Thermal Scope is a high-end thermal scope that offers advanced features and capabilities for professional users. With a 640 × 480 12 µm detector type and a 75 mm lens system with an optical magnification of 3.2x, this scope provides a narrow field of view of 5.9° (H) × 4.4° (V) but offers excellent long-range detection and identification capabilities.\n\nIt has a built-in digital enhancement image processing feature that enhances the clarity of the thermal image. The scope also offers a diopter adjustment range of -5 to +5 dpt, making it suitable for use by people with different eyesight conditions.\n\nThe connectivity options of this scope include Bluetooth 4.3 and Wi-Fi, which allow users to connect to various devices and accessories. It also features a Quad-VGA (1280 × 960) FLCOS display with active on-screen graphics, a refresh rate of 60 Hz, and a battery life of up to 4 hours at 20°C. The scope uses two CR123A 3V lithium batteries for power.\n\nOther features of the irARM Hawk 640-75 Thermal Scope include on-screen controls, a graphic shot counter, a graphic compass, and an Android and iOS app that enables users to stream video, adjust settings, and share images and videos with others. The scope comes with a package that includes a monocular, CR123A battery, cloth, and case, and is backed by a 2-year warranty.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "640 × 480 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "5.9° (H) × 4.4° (V)"
+        ],
+        [
+          "Eye Relief",
+          "25 mm"
+        ],
+        [
+          "Memory",
+          "Up to 2,500 images and 4 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, 2x CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "225 × 89 × 89 mm (8.6 × 3.5 × 3.5 in)"
+        ],
+        [
+          "Weight",
+          "1010 grams"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "75 mm; F/1.00"
+        ],
+        [
+          "Optical Mag",
+          "3.2x"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 8× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancement"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "27 mK"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 4h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A 3V Lithium battery"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960) FLCOS"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "Rangefinder / External battery"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "Battery charging",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Android and iOS App"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "640",
+  "lens_mm": 75,
+  "fov_h": 5.9,
+  "fov_v": 4.4,
+  "optical_mag": 3.2,
+  "weight_g": 1010,
+  "size_text": "225 × 89 × 89 mm",
+  "schematic_model": "hawk",
+  "schematic_variant": "75",
+  "schematic_labels": {
+    "objective": "75 mm lens system · F/1.00",
+    "detector": "640 × 480 · 12 µm · NETD 27 mK",
+    "processing": "Digital Enhancement · 60 Hz refresh rate",
+    "connectivity": "Bluetooth 4.3, Wi-Fi · USB video stream · Up to 2,500 images and 4 hours of video",
+    "display": "Quad-VGA (1280 × 960) FLCOS · active on-screen graphics",
+    "eyepiece": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A 3V Lithium batteries · up to 4h at 20°C",
+    "housing": "225 × 89 × 89 mm · 1010 grams · On screen controls"
+  },
+  "video_url": null,
+  "sort_order": 40,
+  "images": [
+    "A2727",
+    "A2777",
+    "A2774",
+    "A2775",
+    "A2776",
+    "A2773",
+    "A2778",
+    "A2779",
+    "A2780",
+    "A2781",
+    "A2782",
+    "A2783"
+  ],
+  "documents": [],
+  "related": [
+    "hawk-320-50",
+    "hawk-640-50",
+    "hawk-640-25",
+    "hawk-320-75"
+  ]
+}

@@ -1,0 +1,512 @@
+[
+{
+"profile": "lite",
+"md": "",
+"html": ""
+},
+{
+"profile": "lite",
+"md": "   \n\n  ",
+"html": ""
+},
+{
+"profile": "lite",
+"md": "One",
+"html": "<p>One</p>"
+},
+{
+"profile": "lite",
+"md": "One\nTwo",
+"html": "<p>One<br>Two</p>"
+},
+{
+"profile": "lite",
+"md": "One\n\nTwo",
+"html": "<p>One</p>\n<p>Two</p>"
+},
+{
+"profile": "lite",
+"md": "One\r\n\r\nTwo",
+"html": "<p>One</p>\n<p>Two</p>"
+},
+{
+"profile": "lite",
+"md": "One\rTwo",
+"html": "<p>One<br>Two</p>"
+},
+{
+"profile": "lite",
+"md": "## Head",
+"html": "<h3>Head</h3>"
+},
+{
+"profile": "lite",
+"md": "##Head",
+"html": "<p>##Head</p>"
+},
+{
+"profile": "lite",
+"md": "# Head",
+"html": "<p># Head</p>"
+},
+{
+"profile": "lite",
+"md": "### Head",
+"html": "<p>### Head</p>"
+},
+{
+"profile": "lite",
+"md": "## Head\nText",
+"html": "<h3>Head</h3>\n<p>Text</p>"
+},
+{
+"profile": "lite",
+"md": "Text\n## Head",
+"html": "<p>Text</p>\n<h3>Head</h3>"
+},
+{
+"profile": "lite",
+"md": "- a\n- b",
+"html": "<ul><li>a</li><li>b</li></ul>"
+},
+{
+"profile": "lite",
+"md": "-a",
+"html": "<p>-a</p>"
+},
+{
+"profile": "lite",
+"md": "Intro\n- a",
+"html": "<p>Intro</p>\n<ul><li>a</li></ul>"
+},
+{
+"profile": "lite",
+"md": "- a\nText",
+"html": "<ul><li>a</li></ul>\n<p>Text</p>"
+},
+{
+"profile": "lite",
+"md": "- a\n\n- b",
+"html": "<ul><li>a</li></ul>\n<ul><li>b</li></ul>"
+},
+{
+"profile": "lite",
+"md": "**b**",
+"html": "<p><strong>b</strong></p>"
+},
+{
+"profile": "lite",
+"md": "a **b** c **d**",
+"html": "<p>a <strong>b</strong> c <strong>d</strong></p>"
+},
+{
+"profile": "lite",
+"md": "** b**",
+"html": "<p>** b**</p>"
+},
+{
+"profile": "lite",
+"md": "**b",
+"html": "<p>**b</p>"
+},
+{
+"profile": "lite",
+"md": "*a*",
+"html": "<p>*a*</p>"
+},
+{
+"profile": "lite",
+"md": "5 * 4 * 3",
+"html": "<p>5 * 4 * 3</p>"
+},
+{
+"profile": "lite",
+"md": "- **a**: b",
+"html": "<ul><li><strong>a</strong>: b</li></ul>"
+},
+{
+"profile": "lite",
+"md": "## **a**",
+"html": "<h3><strong>a</strong></h3>"
+},
+{
+"profile": "lite",
+"md": "[t](https://a.b/c)",
+"html": "<p><a href=\"https://a.b/c\" rel=\"noopener noreferrer\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](/products/)",
+"html": "<p><a href=\"/products/\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](#x)",
+"html": "<p><a href=\"#x\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](mailto:a@b.c)",
+"html": "<p><a href=\"mailto:a@b.c\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](tel:+1-602)",
+"html": "<p><a href=\"tel:+1-602\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](http://a.b)",
+"html": "<p>[t](http://a.b)</p>"
+},
+{
+"profile": "lite",
+"md": "[t](javascript:alert)",
+"html": "<p>[t](javascript:alert)</p>"
+},
+{
+"profile": "lite",
+"md": "[t](//evil.example)",
+"html": "<p>[t](//evil.example)</p>"
+},
+{
+"profile": "lite",
+"md": "[t](/\\evil)",
+"html": "<p>[t](/\\evil)</p>"
+},
+{
+"profile": "lite",
+"md": "[t](data:text/html,x)",
+"html": "<p>[t](data:text/html,x)</p>"
+},
+{
+"profile": "lite",
+"md": "[t](JavaScript:x)",
+"html": "<p>[t](JavaScript:x)</p>"
+},
+{
+"profile": "lite",
+"md": "[](/a/)",
+"html": "<p>[](/a/)</p>"
+},
+{
+"profile": "lite",
+"md": "[**t**](/a/)",
+"html": "<p><a href=\"/a/\"><strong>t</strong></a></p>"
+},
+{
+"profile": "lite",
+"md": "**[t](/a/)**",
+"html": "<p><strong><a href=\"/a/\">t</a></strong></p>"
+},
+{
+"profile": "lite",
+"md": "[t](https://a.b/**x**)",
+"html": "<p><a href=\"https://a.b/**x**\" rel=\"noopener noreferrer\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](https://a.b/?a=1&b=2)",
+"html": "<p><a href=\"https://a.b/?a=1&amp;b=2\" rel=\"noopener noreferrer\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "[t](https://a.b/\"x)",
+"html": "<p><a href=\"https://a.b/&quot;x\" rel=\"noopener noreferrer\">t</a></p>"
+},
+{
+"profile": "lite",
+"md": "<b>x</b>",
+"html": "<p>&lt;b&gt;x&lt;/b&gt;</p>"
+},
+{
+"profile": "lite",
+"md": "<img src=x onerror=alert(1)>",
+"html": "<p>&lt;img src=x onerror=alert(1)&gt;</p>"
+},
+{
+"profile": "lite",
+"md": "a & b",
+"html": "<p>a &amp; b</p>"
+},
+{
+"profile": "lite",
+"md": "&lt;",
+"html": "<p>&amp;lt;</p>"
+},
+{
+"profile": "lite",
+"md": "\"q\" 'a'",
+"html": "<p>&quot;q&quot; &#039;a&#039;</p>"
+},
+{
+"profile": "lite",
+"md": "<0>",
+"html": "<p>&lt;0&gt;</p>"
+},
+{
+"profile": "lite",
+"md": "**a** <0>",
+"html": "<p><strong>a</strong> &lt;0&gt;</p>"
+},
+{
+"profile": "lite",
+"md": "\\*\\*a\\*\\*",
+"html": "<p>**a**</p>"
+},
+{
+"profile": "lite",
+"md": "\\[t](/a/)",
+"html": "<p>[t](/a/)</p>"
+},
+{
+"profile": "lite",
+"md": "a\\\\b",
+"html": "<p>a\\b</p>"
+},
+{
+"profile": "lite",
+"md": "640 × 480 · 12 µm",
+"html": "<p>640 × 480 · 12 µm</p>"
+},
+{
+"profile": "lite",
+"md": "Казанлък **Роза**",
+"html": "<p>Казанлък <strong>Роза</strong></p>"
+},
+{
+"profile": "lite",
+"md": "a b",
+"html": "<p>a b</p>"
+},
+{
+"profile": "lite",
+"md": "﻿Text",
+"html": "<p>Text</p>"
+},
+{
+"profile": "lite",
+"md": "日本 😀",
+"html": "<p>日本 😀</p>"
+},
+{
+"profile": "lite",
+"md": "a\u0000b",
+"html": "<p>ab</p>"
+},
+{
+"profile": "lite",
+"md": "a b",
+"html": "<p>a b</p>"
+},
+{
+"profile": "lite",
+"md": "> q",
+"html": "<p>&gt; q</p>"
+},
+{
+"profile": "lite",
+"md": "1. a",
+"html": "<p>1. a</p>"
+},
+{
+"profile": "lite",
+"md": "---",
+"html": "<p>---</p>"
+},
+{
+"profile": "lite",
+"md": "![a](/assets/news/x/y.webp){10×10}",
+"html": "<p>!<a href=\"/assets/news/x/y.webp\">a</a>{10×10}</p>"
+},
+{
+"profile": "lite",
+"hex": "61ff62",
+"html_hex": "3c703e61ff623c2f703e"
+},
+{
+"profile": "lite",
+"hex": "2a2a61c32a2a",
+"html_hex": "3c703e3c7374726f6e673e61c33c2f7374726f6e673e3c2f703e"
+},
+{
+"profile": "news",
+"md": "## A\n### B",
+"html": "<h2>A</h2>\n<h3>B</h3>"
+},
+{
+"profile": "news",
+"md": "#### A",
+"html": "<p>#### A</p>"
+},
+{
+"profile": "news",
+"md": "1. a\n2. b",
+"html": "<ol><li>a</li><li>b</li></ol>"
+},
+{
+"profile": "news",
+"md": "1) a",
+"html": "<p>1) a</p>"
+},
+{
+"profile": "news",
+"md": "- a\n1. b",
+"html": "<ul><li>a</li></ul>\n<ol><li>b</li></ol>"
+},
+{
+"profile": "news",
+"md": "2026. was",
+"html": "<ol><li>was</li></ol>"
+},
+{
+"profile": "news",
+"md": "*a*",
+"html": "<p><em>a</em></p>"
+},
+{
+"profile": "news",
+"md": "***a***",
+"html": "<p><em><strong>a</strong></em></p>"
+},
+{
+"profile": "news",
+"md": "**a *b* c**",
+"html": "<p><strong>a <em>b</em> c</strong></p>"
+},
+{
+"profile": "news",
+"md": "*a **b** c*",
+"html": "<p><em>a <strong>b</strong> c</em></p>"
+},
+{
+"profile": "news",
+"md": "* a *",
+"html": "<p>* a *</p>"
+},
+{
+"profile": "news",
+"md": "*[t](/a/)*",
+"html": "<p><em><a href=\"/a/\">t</a></em></p>"
+},
+{
+"profile": "news",
+"md": "[*t*](/a/)",
+"html": "<p><a href=\"/a/\"><em>t</em></a></p>"
+},
+{
+"profile": "news",
+"md": "> a\n> b",
+"html": "<blockquote><p>a<br>b</p></blockquote>"
+},
+{
+"profile": "news",
+"md": "> *a*",
+"html": "<blockquote><p><em>a</em></p></blockquote>"
+},
+{
+"profile": "news",
+"md": "---",
+"html": "<hr>"
+},
+{
+"profile": "news",
+"md": "a\n\n---\n\nb",
+"html": "<p>a</p>\n<hr>\n<p>b</p>"
+},
+{
+"profile": "news",
+"md": "--",
+"html": "<p>--</p>"
+},
+{
+"profile": "news",
+"md": "![Alt](/assets/news/p/a.1234abcd.webp){800×600}",
+"html": "<figure class=\"pub-figure\"><img src=\"/assets/news/p/a.1234abcd.webp\" alt=\"Alt\" width=\"800\" height=\"600\" loading=\"lazy\" decoding=\"async\"></figure>"
+},
+{
+"profile": "news",
+"md": "![Alt](/uploads/news/7/0123456789abcdef.960.webp){960x540}",
+"html": "<figure class=\"pub-figure\"><img src=\"/uploads/news/7/0123456789abcdef.960.webp\" alt=\"Alt\" width=\"960\" height=\"540\" loading=\"lazy\" decoding=\"async\"></figure>"
+},
+{
+"profile": "news",
+"md": "![A \"q\"](/assets/news/p/a.jpg){1×2}",
+"html": "<figure class=\"pub-figure\"><img src=\"/assets/news/p/a.jpg\" alt=\"A &quot;q&quot;\" width=\"1\" height=\"2\" loading=\"lazy\" decoding=\"async\"></figure>"
+},
+{
+"profile": "news",
+"md": "![x](/assets/catalog/a/b.webp){1×1}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "![x](/uploads/cv/a/b.webp){1×1}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "![x](/assets/news/../a/b.webp){1×1}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "![x](/assets/news/a/..%2f.svg){1×1}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "![x](/assets/news/a/b.svg){1×1}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "![x](/assets/news/a/b.webp?x){1×1}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "![x](/assets/news/a/b.webp){0×10}",
+"html": ""
+},
+{
+"profile": "news",
+"md": "| A | B |\n| --- | --- |\n| 1 | 2 |",
+"html": "<div class=\"pub-table\" tabindex=\"0\" role=\"region\" aria-label=\"Table\"><table><thead><tr><th scope=\"col\">A</th><th scope=\"col\">B</th></tr></thead><tbody><tr><td>1</td><td>2</td></tr></tbody></table></div>"
+},
+{
+"profile": "news",
+"md": "| A | B |\n| --- | --- |\n| 1 |",
+"html": "<div class=\"pub-table\" tabindex=\"0\" role=\"region\" aria-label=\"Table\"><table><thead><tr><th scope=\"col\">A</th><th scope=\"col\">B</th></tr></thead><tbody><tr><td>1</td><td></td></tr></tbody></table></div>"
+},
+{
+"profile": "news",
+"md": "| A |\n| --- |\n| a \\| b |",
+"html": "<div class=\"pub-table\" tabindex=\"0\" role=\"region\" aria-label=\"Table\"><table><thead><tr><th scope=\"col\">A</th></tr></thead><tbody><tr><td>a | b</td></tr></tbody></table></div>"
+},
+{
+"profile": "news",
+"md": "| A |\n| --- |\n| <script> |",
+"html": "<div class=\"pub-table\" tabindex=\"0\" role=\"region\" aria-label=\"Table\"><table><thead><tr><th scope=\"col\">A</th></tr></thead><tbody><tr><td>&lt;script&gt;</td></tr></tbody></table></div>"
+},
+{
+"profile": "news",
+"md": "|  | B |\n|:---|---:|\n| **1** | 2 |",
+"html": "<div class=\"pub-table\" tabindex=\"0\" role=\"region\" aria-label=\"Table\"><table><thead><tr><td></td><th scope=\"col\">B</th></tr></thead><tbody><tr><td><strong>1</strong></td><td>2</td></tr></tbody></table></div>"
+},
+{
+"profile": "news",
+"md": "| no table |",
+"html": "<p>| no table |</p>"
+},
+{
+"profile": "news",
+"md": "</script><script>alert(1)</script>",
+"html": "<p>&lt;/script&gt;&lt;script&gt;alert(1)&lt;/script&gt;</p>"
+},
+{
+"profile": "news",
+"md": "<!--slot:data--> %%PATH%%",
+"html": "<p>&lt;!--slot:data--&gt; %%PATH%%</p>"
+}
+]

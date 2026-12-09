@@ -1,0 +1,18 @@
+export interface Seo { title: string; description: string; crumb?: string; noindex?: boolean; preload?: string }
+/** Titles and descriptions of every fixed address, from the live site's own where they were good. */
+export const SEO: Record<string, Seo> = {
+  '/': { title: 'irARM™ | Thermal Scopes and Thermal Cores: See it, Aim it, Shoot it', description: 'irARM™ Hawk thermal rifle scopes, Mini monoculars and clip-ons, night vision and thermal cores. 320 and 640 sensors, 12 µm, 25 to 75 mm lenses. Request pricing.' },
+  '/products/': { title: 'Our products | irARM Thermal Scopes, Night Vision and Components', description: 'All irARM products: the Hawk and Mini thermal scope lines, the PVS-14 night vision monocular, laser rangefinders and OEM components.', crumb: 'Products' },
+  '/hawk-thermal-scope-line/': { title: 'Hawk Thermal Scope Line | irARM 320 and 640 Rifle Scopes', description: 'Eight irARM Hawk thermal rifle scopes: 320 or 640 sensor, 25, 35, 50 or 75 mm lens. Compare field of view, magnification, size and weight.', crumb: 'Hawk Thermal Scope Line' },
+  '/mini-thermal-scope/': { title: 'Mini Thermal Scope Line | irARM Monoculars, Clip-ons and Fusion', description: 'Compact irARM thermal optics: Mini and PVST monoculars, T-Clip and Mini clip-ons and PVSF fusion scopes, from 235 grams.', crumb: 'Mini Thermal Scope Line' },
+  '/night-vision-scope/': { title: 'Night Vision Scope Line | irARM PVS-14 Monocular', description: 'The irARM PVS-14 night vision monocular: GEN 2/3 (no tube), 40° × 40° field of view, 335 grams, one AA battery.', crumb: 'Night Vision Scope Line' },
+  '/components-oem/': { title: 'Components and OEM | irARM Thermal Cores and Rangefinders', description: 'Thermal imaging cores, EO/IR components and laser rangefinders for OEM integration, UAS payloads and professional imaging systems.', crumb: 'Components and OEM' },
+  '/thermal-scopes/': { title: 'Choosing a Thermal Scope for Hunting | irARM™ Scope Lines', description: 'Two numbers decide most of the choice: the sensor, 320 or 640, and the lens, from 25 to 75 mm. How to choose a thermal scope for hunting.', crumb: 'Thermal Scopes' },
+  '/latest-news/': { title: 'Latest News on Thermal Optics & Scopes | irARM™ Blog', description: 'Guides and news from irARM on thermal scopes, thermal cores, night vision and trade fairs.', crumb: 'Latest News' },
+  '/about-us/': { title: 'About irARM™ | Compact Thermal Imaging for Professional Integration', description: 'irARM™ is a product brand of Erglon: compact thermal imaging cores, AI-ready LWIR modules, fusion cameras and EO/IR components.', crumb: 'About Us' },
+  '/contact/': { title: 'Get in Touch with irARM™ | Customer Support & Inquiries', description: 'Contact irARM LTD in Kazanlak, Bulgaria: call 602-284-8038, email sales@irarm.com or send us a message. Answers to common questions.', crumb: 'Contact' },
+  '/careers/': { title: 'Join Our Team at irARM™ | Careers and Job Openings', description: 'Current openings at irARM: Embedded Software Developer, Software Engineer/Architect C++ and iOS/Android Mobile Application Developer.', crumb: 'Careers' },
+  '/support/': { title: 'Support | irARM User Manuals, Firmware and Warranty', description: 'Request the user manual or firmware for your irARM Hawk or Mini scope, and read about warranty and returns.', crumb: 'Support' },
+  '/privacy/': { title: 'Privacy Policy | irARM™', description: 'How irARM LTD collects, uses and discloses your information, and your privacy rights.', crumb: 'Privacy Policy' },
+  '/404/': { title: 'Page not found | irARM', description: 'This page could not be found.', noindex: true },
+};

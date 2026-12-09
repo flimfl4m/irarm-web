@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "hawk-thermal-scope-line",
+    "name": "Hawk Thermal Scope Line",
+    "intro_md": "Thermal rifle scopes with a 320 or a 640 sensor and a 25, 35, 50 or 75 mm lens. Built in Bluetooth and Wi-Fi connect to a phone app or transfer images and videos, and every scope records up to 4 hours of footage.",
+    "sort_order": 10,
+    "is_visible": true
+  },
+  {
+    "slug": "mini-thermal-scope",
+    "name": "Mini Thermal Scope Line",
+    "intro_md": "The compact end of the range: thermal monoculars, clip-ons and fusion scopes, from 235 grams.",
+    "sort_order": 20,
+    "is_visible": true
+  },
+  {
+    "slug": "night-vision-scope",
+    "name": "Night Vision Scope Line",
+    "intro_md": "The PVS-14 night vision monocular. Detector Type: GEN 2/3 (no tube).",
+    "sort_order": 30,
+    "is_visible": true
+  },
+  {
+    "slug": "components-oem",
+    "name": "Components and OEM",
+    "intro_md": "Components for integration: laser rangefinders that measure from 5 m to 1000 m or 1800 m, and the iGhost Protocol.",
+    "sort_order": 40,
+    "is_visible": true
+  }
+]

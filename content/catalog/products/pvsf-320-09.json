@@ -1,0 +1,157 @@
+{
+  "slug": "pvsf-320-09",
+  "category": "mini-thermal-scope",
+  "family": "Fusion",
+  "status": "published",
+  "name": "PVSF 320-09",
+  "sku": null,
+  "summary": "Discover the power of irARM PVSF 320-09 Thermal Scope. Compact design, exceptional performance.",
+  "seo_title": "irARM PVSF 320-09 | Fusion Scope with Thermal & Night Vision",
+  "description_md": "The irARM PVSF 320-09 is a high-performance fusion scope that seamlessly integrates thermal and night vision technologies, providing versatile imaging capabilities for professional applications. Equipped with a 320×240 12 µm thermal detector and a 24.5° × 18.3° field of view, it delivers sharp and detailed imagery in a wide range of conditions. With 25 mm eye relief, the scope ensures comfortable viewing for extended periods, making it ideal for surveillance, security, tactical operations, wildlife observation, and search and rescue missions.\n\nThe PVSF 320-09 can record up to 1.5 hours of video, enabling reliable documentation of field activities. Its compact, ergonomic design—measuring 175 × 71 × 87 mm and weighing 442 grams—offers portability without compromising stability or performance. The monocular is supplied as a complete kit, including two CR123A batteries, a protective cloth, and a carrying case, providing everything needed for immediate deployment in the field.\n\nThis fusion scope also supports advanced imaging features such as digital enhancement, adjustable display settings, and optional wireless connectivity, allowing users to adapt to a variety of operational environments. Backed by a two-year warranty, the irARM PVSF 320-09 combines high-resolution thermal imaging, night vision capabilities, and practical usability, making it a versatile and dependable solution for professional users requiring compact yet powerful observation technology.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "320 × 240 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "24.5° (H) × 18.3° (V)"
+        ],
+        [
+          "Eye Relief",
+          "25 mm"
+        ],
+        [
+          "Memory",
+          "1.5 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, 2x CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "175 × 71 × 87 mm (6.9 × 2.8 × 3.4 in)"
+        ],
+        [
+          "Weight",
+          "442 g"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "9.1 mm; F/1.0"
+        ],
+        [
+          "Optical Mag",
+          "1.0×"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 4× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancements and colorization"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "27 mK"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 2h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A or one 18650 Lithium"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi (option)"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960)"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "CMOS camera, Rangefinder"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "External battery",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Application Controls",
+        "Guided reticles"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "320",
+  "lens_mm": 9.1,
+  "fov_h": 24.5,
+  "fov_v": 18.3,
+  "optical_mag": 1,
+  "weight_g": 442,
+  "size_text": "175 × 71 × 87 mm",
+  "schematic_model": "pvsf",
+  "schematic_variant": "9",
+  "schematic_labels": {
+    "objective": "9.1 mm lens system · F/1.0",
+    "detector": "320 × 240 · 12 µm · NETD 27 mK",
+    "nightvision": "Fused with the thermal image",
+    "processing": "Digital Enhancements and colorization · 60 Hz",
+    "display": "Quad-VGA (1280 × 960) · active on-screen graphics",
+    "eyepiece": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A or one 18650 Lithium · up to 2h at 20°C",
+    "housing": "175 × 71 × 87 mm · 442 grams"
+  },
+  "video_url": null,
+  "sort_order": 190,
+  "images": [
+    "A2712"
+  ],
+  "documents": [],
+  "related": [
+    "t-clip_320-35",
+    "640-mini",
+    "mini-320-09-clip-on",
+    "320-mini"
+  ]
+}

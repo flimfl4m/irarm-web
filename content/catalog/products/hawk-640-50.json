@@ -1,0 +1,167 @@
+{
+  "slug": "hawk-640-50",
+  "category": "hawk-thermal-scope-line",
+  "family": "Hawk 640",
+  "status": "published",
+  "name": "Hawk 640-50",
+  "sku": null,
+  "summary": "Conquer the distance with irARM Hawk 640-50 Thermal Scope. Unmatched clarity and precision for outdoor enthusiasts.",
+  "seo_title": "irARM Hawk 640-50 Thermal Scope | Distance Conqueror",
+  "description_md": "Step up your game with the irARM Hawk 640-50 Thermal Scope, the perfect tool for long-range outdoor activities and hunting. With a crystal-clear 640 x 480 resolution and an 8.8° x 6.6° wide field of view, this monocular provides a precise viewing experience for long-range targeting. The diopter adjustment of -5 to +5 dpt allows you to customize the view according to your vision.\n\nThis thermal scope features wireless connectivity with Bluetooth 4.3 and Wi-Fi for easy data sharing and live streaming. The display is a Quad-VGA FLCOS with active on-screen graphics and a refresh rate of 60 Hz. It supports USB accessories such as a rangefinder or an external battery. You can also control this device through an Android and iOS app.\n\nWith up to 4 hours of video memory, you can capture and record your outdoor adventures and store them for later viewing. The built-in battery charging feature ensures you never miss a shot while the USB video stream and Wi-Fi video stream features allow you to share your experiences with your friends and family. With on-screen controls, a graphic shot counter, and a graphic compass, this thermal scope is an essential tool for any outdoor enthusiast who demands precision and clarity in long-range targeting.\n\nThe Hawk 640-50 is also written as **640/50** or **640x50**: a 640 sensor paired with a 50 mm lens. That combination is the middle of the Hawk range, meant for mixed ground where shots run out to roughly 150 to 200 metres. Shorter 25 and 35 mm lenses give a wider field of view for close work, and the 75 mm reaches further across open fields. All of them are listed on the [Hawk thermal scope line](/hawk-thermal-scope-line/) page.",
+  "specs": [
+    {
+      "title": "Information",
+      "rows": [
+        [
+          "Detector Type",
+          "640 × 480 12 µm"
+        ],
+        [
+          "FoV [H × V]",
+          "8.8° (H) × 6.6° (V)"
+        ],
+        [
+          "Eye Relief",
+          "25 mm"
+        ],
+        [
+          "Memory",
+          "4 hours of video"
+        ],
+        [
+          "Package",
+          "Monocular, CR123A Battery, Cloth, Case"
+        ],
+        [
+          "Size",
+          "197 × 71 × 87 mm (7.7 × 2.8 × 3.4 in)"
+        ],
+        [
+          "Weight",
+          "837 grams"
+        ],
+        [
+          "Warranty",
+          "2 years"
+        ]
+      ]
+    },
+    {
+      "title": "Optics",
+      "rows": [
+        [
+          "Lens System",
+          "50 mm; F/1.00"
+        ],
+        [
+          "Optical Mag",
+          "2.1x"
+        ],
+        [
+          "Digital Zoom",
+          "1× – 8× continuous"
+        ],
+        [
+          "Image Processing",
+          "Digital Enhancement"
+        ],
+        [
+          "Noise Equivalent Temperature Difference",
+          "27 mK"
+        ],
+        [
+          "Diopter Adjustment",
+          "-5 to +5 dpt"
+        ]
+      ]
+    },
+    {
+      "title": "Connectivity",
+      "rows": [
+        [
+          "Battery Life",
+          "Up to 4h at 20°C"
+        ],
+        [
+          "Battery type",
+          "Two CR123A 3V Lithium battery"
+        ],
+        [
+          "Wireless",
+          "Bluetooth 4.3, Wi-Fi"
+        ],
+        [
+          "Display",
+          "Quad-VGA (1280 × 960) FLCOS"
+        ],
+        [
+          "Graphics",
+          "Active on screen Graphics"
+        ],
+        [
+          "Refresh Rate",
+          "60 Hz"
+        ],
+        [
+          "USB accessories",
+          "Rangefinder / External battery"
+        ]
+      ]
+    },
+    {
+      "title": "Features",
+      "list": [
+        "Battery charging",
+        "USB video stream",
+        "Wi-Fi video stream",
+        "Graphic Shot Counter",
+        "Graphic Compass",
+        "On screen controls",
+        "Android and iOS App"
+      ]
+    }
+  ],
+  "tables": [],
+  "sensor": "640",
+  "lens_mm": 50,
+  "fov_h": 8.8,
+  "fov_v": 6.6,
+  "optical_mag": 2.1,
+  "weight_g": 837,
+  "size_text": "197 × 71 × 87 mm",
+  "schematic_model": "hawk",
+  "schematic_variant": "50",
+  "schematic_labels": {
+    "objective": "50 mm lens system · F/1.00",
+    "detector": "640 × 480 · 12 µm · NETD 27 mK",
+    "processing": "Digital Enhancement · 60 Hz refresh rate",
+    "connectivity": "Bluetooth 4.3, Wi-Fi · USB video stream · 4 hours of video",
+    "display": "Quad-VGA (1280 × 960) FLCOS · active on-screen graphics",
+    "eyepiece": "Eye relief 25 mm · diopter adjustment −5 to +5 dpt",
+    "power": "Two CR123A 3V Lithium batteries · up to 4h at 20°C",
+    "housing": "197 × 71 × 87 mm · 837 grams · On screen controls"
+  },
+  "video_url": null,
+  "sort_order": 30,
+  "images": [
+    "A2716",
+    "A2731",
+    "A2733",
+    "A2724",
+    "A2725",
+    "A2726",
+    "A2734",
+    "A2736",
+    "A2738",
+    "A2739",
+    "A2740",
+    "A2741"
+  ],
+  "documents": [],
+  "related": [
+    "hawk-320-75",
+    "hawk-640-35",
+    "hawk-640-75",
+    "hawk-320-50"
+  ]
+}

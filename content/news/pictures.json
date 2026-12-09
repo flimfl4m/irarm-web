@@ -1,0 +1,590 @@
+{
+ "irarm-hemus-2026": {
+  "cover": {
+   "path_base": "/assets/news/irarm-hemus-2026/cover.d670bd2a",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 630
+  },
+  "cover_alt": "The irARM stand at HEMUS 2026 in Plovdiv",
+  "https://irarm.com/wp-content/uploads/2026/06/irarm-thermal-weapon-sight-hemus-2026.webp": {
+   "path": "/assets/news/irarm-hemus-2026/picture-1.cbb4d269.webp",
+   "width": 960,
+   "height": 480
+  },
+  "https://irarm.com/wp-content/uploads/2026/06/irarm-night-vision-goggles-hemus-2026.webp": {
+   "path": "/assets/news/irarm-hemus-2026/picture-2.d6b400ad.webp",
+   "width": 960,
+   "height": 480
+  },
+  "https://irarm.com/wp-content/uploads/2026/06/irarm-thermal-imaging-drone-hemus-2026.webp": {
+   "path": "/assets/news/irarm-hemus-2026/picture-3.e8d78b07.webp",
+   "width": 960,
+   "height": 480
+  },
+  "https://irarm.com/wp-content/uploads/2026/06/irarm-helmet-night-vision-hemus-2026.webp": {
+   "path": "/assets/news/irarm-hemus-2026/picture-4.e9f799ce.webp",
+   "width": 960,
+   "height": 480
+  }
+ },
+ "thermal-cores-and-ai-vision-for-dominance": {
+  "cover": {
+   "path_base": "/assets/news/thermal-cores-and-ai-vision-for-dominance/cover.fed73a6b",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 630
+  },
+  "cover_alt": "A compact thermal core projecting an outlined human figure",
+  "https://irarm.com/wp-content/uploads/2026/03/Legacy-vs.-Modern-Resolution-Scaling.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-1.00be4271.webp",
+   "width": 960,
+   "height": 504
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/Functional-Block-Diagram-of-a-System-on-Chip-.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-2.c10f5c36.webp",
+   "width": 900,
+   "height": 881
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/perception-computer-imaging-demo.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-3.ad8102ef.webp",
+   "width": 800,
+   "height": 533
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/tactical-urban-isr-visible-spectrum-baseline-1200x800.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-4.b88ab27f.webp",
+   "width": 960,
+   "height": 640
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/edge-processed-perception-imaging-1003x800.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-5.0dcb810d.webp",
+   "width": 960,
+   "height": 766
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/multi-spectrum-sensor-fusion-comparison.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-6.25af4d06.webp",
+   "width": 800,
+   "height": 365
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/legacy-vs-modern-tactical-thermal-detection-1.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-7.2b396d89.webp",
+   "width": 960,
+   "height": 338
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/night-vision-perception-computer-performance-1.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-8.a2aae033.webp",
+   "width": 960,
+   "height": 292
+  },
+  "https://irarm.com/wp-content/uploads/2026/03/Edge-AI-Platform-Agnostic-Deployment.webp": {
+   "path": "/assets/news/thermal-cores-and-ai-vision-for-dominance/picture-9.0c29d284.webp",
+   "width": 960,
+   "height": 504
+  }
+ },
+ "thermal-imaging-for-vehicle-safety": {
+  "cover": {
+   "path_base": "/assets/news/thermal-imaging-for-vehicle-safety/cover.e2f761c9",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 600
+  },
+  "cover_alt": "A thermal view of the road from the driver’s seat",
+  "https://irarm.com/wp-content/uploads/2025/03/PAEB-systems.webp": {
+   "path": "/assets/news/thermal-imaging-for-vehicle-safety/picture-1.045bada3.webp",
+   "width": 778,
+   "height": 478
+  },
+  "https://irarm.com/wp-content/uploads/2025/03/car-in-the-dark.webp": {
+   "path": "/assets/news/thermal-imaging-for-vehicle-safety/picture-2.a8d43847.webp",
+   "width": 960,
+   "height": 720
+  },
+  "https://irarm.com/wp-content/uploads/2023/02/truevision-core-1280.webp": {
+   "path": "/assets/news/thermal-imaging-for-vehicle-safety/picture-3.bb82ed19.webp",
+   "width": 800,
+   "height": 800
+  },
+  "https://irarm.com/wp-content/uploads/2021/01/640-320-thermal-core-800x800-contrast1.webp": {
+   "path": "/assets/news/thermal-imaging-for-vehicle-safety/picture-4.1e5f251d.webp",
+   "width": 800,
+   "height": 800
+  }
+ },
+ "which-is-better-night-vision-or-thermal-imaging": {
+  "cover": {
+   "path_base": "/assets/news/which-is-better-night-vision-or-thermal-imaging/cover.0aa2d8eb",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 600
+  },
+  "cover_alt": "A wild boar in thermal imaging beside soldiers in green night vision",
+  "https://irarm.com/wp-content/uploads/2024/10/night-vision-visualised.webp": {
+   "path": "/assets/news/which-is-better-night-vision-or-thermal-imaging/picture-1.a1dc7a73.webp",
+   "width": 772,
+   "height": 516
+  },
+  "https://irarm.com/wp-content/uploads/2024/10/thermal-vision-rifle-scope-in-action.webp": {
+   "path": "/assets/news/which-is-better-night-vision-or-thermal-imaging/picture-2.ded6125b.webp",
+   "width": 320,
+   "height": 243
+  },
+  "https://irarm.com/wp-content/uploads/2024/10/Applications-and-Use-Cases-1.webp": {
+   "path": "/assets/news/which-is-better-night-vision-or-thermal-imaging/picture-3.05ca4cf0.webp",
+   "width": 900,
+   "height": 295
+  },
+  "https://irarm.com/wp-content/uploads/2024/10/irarm-top-rated-thermal-scope.webp": {
+   "path": "/assets/news/which-is-better-night-vision-or-thermal-imaging/picture-4.5bd78774.webp",
+   "width": 800,
+   "height": 800
+  }
+ },
+ "how-to-do-hog-hunting": {
+  "cover": {
+   "path_base": "/assets/news/how-to-do-hog-hunting/cover.2ea28e84",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 630
+  },
+  "cover_alt": "A wild boar looking out of the bushes",
+  "https://irarm.com/wp-content/uploads/2024/07/find-a-place-to-hunt.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-1.ac0e352b.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2023/10/hawk-thermal-scopes-in-the-field.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-2.c8ec69cd.webp",
+   "width": 600,
+   "height": 350
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/camouflage-binoculars-hunting.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-3.586c9522.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/wooden-lookout-tower-hunting-woods-meadow.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-4.abce3b8b.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/wild-boar-herd-water-hole-forest.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-5.ba6fbb88.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/brown-hunting-dog-hunt-woods-high-quality-photo.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-6.1939a25d.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/man-calling-wild-hogs-with-a-wistle-sound.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-7.35fdc776.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/hunter-firing-at-wild-hog-that-he-aimed-for.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-8.7eb5c9c4.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2024/07/knife-wild-hog-hunt.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-9.6ec37d51.webp",
+   "width": 400,
+   "height": 286
+  },
+  "https://irarm.com/wp-content/uploads/2023/09/thermal-optic-hawk.webp": {
+   "path": "/assets/news/how-to-do-hog-hunting/picture-10.b8195239.webp",
+   "width": 960,
+   "height": 405
+  }
+ },
+ "thermal-scopes-for-hog-hunting": {
+  "cover": {
+   "path_base": "/assets/news/thermal-scopes-for-hog-hunting/cover.39c612e6",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 630
+  },
+  "cover_alt": "The same hog in four thermal palettes",
+  "https://irarm.com/wp-content/uploads/2024/06/hunting-wild-hogs-thermal-imaging.webp": {
+   "path": "/assets/news/thermal-scopes-for-hog-hunting/picture-1.bffe22a3.webp",
+   "width": 449,
+   "height": 250
+  },
+  "https://irarm.com/wp-content/uploads/2024/06/wild-boars-tread-softly-through-underbrush-their-coarse-fur-glistening-with-dew-copy.webp": {
+   "path": "/assets/news/thermal-scopes-for-hog-hunting/picture-2.16af355a.webp",
+   "width": 450,
+   "height": 250
+  },
+  "https://irarm.com/wp-content/uploads/2023/09/thermal-optic-hawk.webp": {
+   "path": "/assets/news/thermal-scopes-for-hog-hunting/picture-3.b8195239.webp",
+   "width": 960,
+   "height": 405
+  },
+  "https://irarm.com/wp-content/uploads/2024/06/hog-hunting-via-thermal-scope.webp": {
+   "path": "/assets/news/thermal-scopes-for-hog-hunting/picture-4.677ffb23.webp",
+   "width": 960,
+   "height": 504
+  },
+  "https://irarm.com/wp-content/uploads/2024/06/targeted-hog-in-hunt.webp": {
+   "path": "/assets/news/thermal-scopes-for-hog-hunting/picture-5.a2758066.webp",
+   "width": 443,
+   "height": 250
+  }
+ },
+ "what-should-i-look-for-in-a-thermal-scope": {
+  "cover": {
+   "path_base": "/assets/news/what-should-i-look-for-in-a-thermal-scope/cover.2c61c428",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 600
+  },
+  "cover_alt": "Thermal image of a deer",
+  "https://irarm.com/wp-content/uploads/2023/03/truevision-core-640-320.webp": {
+   "path": "/assets/news/what-should-i-look-for-in-a-thermal-scope/picture-1.0719339e.webp",
+   "width": 800,
+   "height": 800
+  },
+  "https://irarm.com/wp-content/uploads/2023/10/guide-to-How-to-Clean-a-Thermal-Scope-Lens.webp": {
+   "path": "/assets/news/what-should-i-look-for-in-a-thermal-scope/picture-2.40b7854e.webp",
+   "width": 960,
+   "height": 502
+  },
+  "https://irarm.com/wp-content/uploads/2024/03/What-should-I-look-for-in-a-thermal-scope-picture-1.webp": {
+   "path": "/assets/news/what-should-i-look-for-in-a-thermal-scope/picture-3.acba98fa.webp",
+   "width": 720,
+   "height": 405
+  },
+  "https://irarm.com/wp-content/uploads/2023/03/irARM-Mini-on-a-cutted-wood.webp": {
+   "path": "/assets/news/what-should-i-look-for-in-a-thermal-scope/picture-4.efffa66d.webp",
+   "width": 800,
+   "height": 800
+  },
+  "https://irarm.com/wp-content/uploads/2023/03/irARM-640-Mini-mounted-on-a-helmet.webp": {
+   "path": "/assets/news/what-should-i-look-for-in-a-thermal-scope/picture-5.2afc7c34.webp",
+   "width": 800,
+   "height": 800
+  }
+ },
+ "how-far-can-you-shoot-with-a-thermal-scope": {
+  "cover": {
+   "path_base": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/cover.c96dc119",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 600
+  },
+  "cover_alt": "A rifle with a scope in an open field",
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-1.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-1.e7d99442.webp",
+   "width": 384,
+   "height": 308
+  },
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-2.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-2.0def3a83.webp",
+   "width": 525,
+   "height": 420
+  },
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-3.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-3.c902f629.webp",
+   "width": 388,
+   "height": 280
+  },
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-4-1.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-4.443ed74a.webp",
+   "width": 394,
+   "height": 280
+  },
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-5.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-5.37396a54.webp",
+   "width": 529,
+   "height": 397
+  },
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-6.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-6.4f41ec27.webp",
+   "width": 528,
+   "height": 396
+  },
+  "https://irarm.com/wp-content/uploads/2023/12/How-far-can-you-shoot-with-a-thermal-scope-picure-7.webp": {
+   "path": "/assets/news/how-far-can-you-shoot-with-a-thermal-scope/picture-7.74a2865c.webp",
+   "width": 635,
+   "height": 479
+  }
+ },
+ "how-to-clean-thermal-scope-lens": {
+  "cover": {
+   "path_base": "/assets/news/how-to-clean-thermal-scope-lens/cover.40b7854e",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 628
+  },
+  "cover_alt": "A Hawk thermal scope resting on a tree stump after use",
+  "https://irarm.com/wp-content/uploads/2023/10/lens-Cleaning-Essentials.webp": {
+   "path": "/assets/news/how-to-clean-thermal-scope-lens/picture-1.ec70fcea.webp",
+   "width": 388,
+   "height": 300
+  },
+  "https://irarm.com/wp-content/uploads/2023/10/hawk-thermal-scopes-in-the-field.webp": {
+   "path": "/assets/news/how-to-clean-thermal-scope-lens/picture-2.c8ec69cd.webp",
+   "width": 600,
+   "height": 350
+  }
+ },
+ "thermal-cameras-in-drone-technology": {
+  "cover": {
+   "path_base": "/assets/news/thermal-cameras-in-drone-technology/cover.8803de42",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 628
+  },
+  "cover_alt": "A drone with a thermal camera flying over a field",
+  "https://irarm.com/wp-content/uploads/2023/09/thermal-camera-visual-output.webp": {
+   "path": "/assets/news/thermal-cameras-in-drone-technology/picture-1.dda0d5b4.webp",
+   "width": 960,
+   "height": 357
+  },
+  "https://irarm.com/wp-content/uploads/2023/09/irARM-thermal-core-on-drone.webp": {
+   "path": "/assets/news/thermal-cameras-in-drone-technology/picture-2.e51bba24.webp",
+   "width": 350,
+   "height": 182
+  },
+  "https://irarm.com/wp-content/uploads/2023/09/irARM-ThruVision-640-9-Kit.webp": {
+   "path": "/assets/news/thermal-cameras-in-drone-technology/picture-3.d89c8fb9.webp",
+   "width": 300,
+   "height": 300
+  }
+ },
+ "unveiling-the-enigmatic-world-of-thermal-optics": {
+  "cover": {
+   "path_base": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/cover.41e7ceab",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 628
+  },
+  "cover_alt": "A wolf seen through a thermal camera",
+  "https://irarm.com/wp-content/uploads/2023/07/scope-divider.webp": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-1.acd7bf22.webp",
+   "width": 520,
+   "height": 127
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/shutter-camera-divider.webp": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-2.0765d781.webp",
+   "width": 603,
+   "height": 178
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/setting-up-thermal-vision-target.jpg": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-3.4eceebff.webp",
+   "width": 320,
+   "height": 243
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/long-distance-bear-target.jpg": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-4.e1751bd4.webp",
+   "width": 257,
+   "height": 196
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/irARM-Hawk-640-75-thermal-lens-vision.jpeg": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-5.a95b7811.webp",
+   "width": 640,
+   "height": 480
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/irarm-hawk-640-50mm-lens.jpg": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-6.a81a4be6.webp",
+   "width": 700,
+   "height": 438
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/understanding-the-difference-between-pixel-pitches.jpg": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-7.e7ea9069.webp",
+   "width": 960,
+   "height": 502
+  },
+  "https://irarm.com/wp-content/uploads/2023/07/optical-layout-of-the-camera-focal-plane-array-FPA-800x328.webp": {
+   "path": "/assets/news/unveiling-the-enigmatic-world-of-thermal-optics/picture-8.e8b906c3.webp",
+   "width": 800,
+   "height": 328
+  }
+ },
+ "night-vision-vs-thermal-imaging-in-rain": {
+  "cover": {
+   "path_base": "/assets/news/night-vision-vs-thermal-imaging-in-rain/cover.f8865ac1",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 600
+  },
+  "cover_alt": "A stag in night vision beside a herd in thermal imaging",
+  "https://irarm.com/wp-content/uploads/2023/05/Night-Vision-Vs-Thermal-Imaging-In-Rain-picture-2-jpg.webp": {
+   "path": "/assets/news/night-vision-vs-thermal-imaging-in-rain/picture-1.c6bfc425.webp",
+   "width": 800,
+   "height": 400
+  },
+  "https://irarm.com/wp-content/uploads/2023/05/Night-Vision-Vs-Thermal-Imaging-In-Rain-picture-1-.webp": {
+   "path": "/assets/news/night-vision-vs-thermal-imaging-in-rain/picture-2.5b662ba9.webp",
+   "width": 800,
+   "height": 341
+  }
+ },
+ "advantages-of-using-thermal-scopes": {
+  "cover": {
+   "path_base": "/assets/news/advantages-of-using-thermal-scopes/cover.6fb9cad1",
+   "ext": "webp",
+   "widths": [
+    480,
+    600
+   ],
+   "width": 600,
+   "height": 400
+  },
+  "cover_alt": "A stag in thermal colors inside a reticle"
+ },
+ "how-thermal-scopes-work": {
+  "cover": {
+   "path_base": "/assets/news/how-thermal-scopes-work/cover.dfd84849",
+   "ext": "webp",
+   "widths": [
+    480,
+    600
+   ],
+   "width": 600,
+   "height": 400
+  },
+  "cover_alt": "A person walking, seen in a grey thermal view",
+  "https://irarm.com/wp-content/uploads/2023/09/thermal-camera-visual-output-800x298.webp": {
+   "path": "/assets/news/how-thermal-scopes-work/picture-1.df4f937d.webp",
+   "width": 800,
+   "height": 298
+  }
+ },
+ "the-future-of-thermal-scopes": {
+  "cover": {
+   "path_base": "/assets/news/the-future-of-thermal-scopes/cover.b3dc0cd0",
+   "ext": "webp",
+   "widths": [
+    480,
+    600
+   ],
+   "width": 600,
+   "height": 400
+  },
+  "cover_alt": "A building in a rainbow thermal palette"
+ },
+ "nuremberg-annual-iwa-outdoor": {
+  "cover": {
+   "path_base": "/assets/news/nuremberg-annual-iwa-outdoor/cover.23d309e7",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1429,
+   "height": 943
+  },
+  "cover_alt": "The irARM stand at IWA OutdoorClassics in Nuremberg",
+  "https://irarm.com/wp-content/uploads/2023/03/izlojenie2-1070x800.jpg": {
+   "path": "/assets/news/nuremberg-annual-iwa-outdoor/picture-1.c2b2e3ce.webp",
+   "width": 960,
+   "height": 718
+  }
+ },
+ "irarm-develops-new-12um-thermal-core": {
+  "cover": {
+   "path_base": "/assets/news/irarm-develops-new-12um-thermal-core/cover.102224c3",
+   "ext": "webp",
+   "widths": [
+    480,
+    512
+   ],
+   "width": 512,
+   "height": 341
+  },
+  "cover_alt": "A ThruVision thermal core"
+ },
+ "what-is-the-lifespan-of-a-thermal-scope": {
+  "cover": {
+   "path_base": "/assets/news/what-is-the-lifespan-of-a-thermal-scope/cover.96764688",
+   "ext": "webp",
+   "widths": [
+    480,
+    800,
+    1200
+   ],
+   "width": 1200,
+   "height": 600
+  },
+  "cover_alt": "A hunter looking through a thermal scope",
+  "https://irarm.com/wp-content/uploads/2022/04/hawk-640-75.webp": {
+   "path": "/assets/news/what-is-the-lifespan-of-a-thermal-scope/picture-1.0c957f32.webp",
+   "width": 800,
+   "height": 800
+  },
+  "https://irarm.com/wp-content/uploads/2025/02/irARM_Dagger_320-75-scaled-copy.webp": {
+   "path": "/assets/news/what-is-the-lifespan-of-a-thermal-scope/picture-2.44e2ab62.webp",
+   "width": 960,
+   "height": 522
+  },
+  "https://irarm.com/wp-content/uploads/2025/02/screen2.webp": {
+   "path": "/assets/news/what-is-the-lifespan-of-a-thermal-scope/picture-3.c6547a79.webp",
+   "width": 880,
+   "height": 501
+  }
+ }
+}
